@@ -46,15 +46,15 @@ The effects of all the options is described in the flowing sections
 
 ## General
 
-https://github.com/RamonUnch/AltDrag/raw/main/HelpImages/GeneralDiag.png
+![](https://github.com/RamonUnch/AltDrag/raw/main/HelpImages/GeneralDiag.png)
 
 ## Mouse
 
-https://github.com/RamonUnch/AltDrag/raw/main/HelpImages/MouseDiag.png
+![](https://github.com/RamonUnch/AltDrag/raw/main/HelpImages/MouseDiag.png)
 
 ## Keyboard
 
-https://github.com/RamonUnch/AltDrag/raw/main/HelpImages/KeyboardDiag.png
+![](https://github.com/RamonUnch/AltDrag/raw/main/HelpImages/KeyboardDiag.png)
 
 ## Blacklists
 Sometime an AltDrag action interacts with a window you do not want.
@@ -113,7 +113,7 @@ Finally more blacklists can be found in the AltDrag.ini file:
 
 ## Advanced
 
-https://github.com/RamonUnch/AltDrag/raw/main/HelpImages/AdvancedDiag.png
+![](https://github.com/RamonUnch/AltDrag/raw/main/HelpImages/AdvancedDiag.png)
 
 ## Directly edit AltDrag.ini
 
