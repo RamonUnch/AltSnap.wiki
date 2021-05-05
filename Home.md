@@ -1,5 +1,3 @@
-# Index
-Welcome to the AltDrag wiki! it is WIP
 # General AltDrag usage
 # Tricks you should know
 Note that those tricks are mostly the same than for the Original AltDrag
