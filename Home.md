@@ -40,6 +40,7 @@ By default when lunching AltDrag, an icon will be displayed in the tray.
 1) Icon can be left-clicked to enable/disable AltDrag.
 2) Icon can be right-clicked to display a menu
 3) Icon can be middle-clicked to open the AltDrag.ini file (Advanced users only).
+
 In the tray menu you can select Options and a dialog box with several tabs will open. 
 The effects of all the options is described in the flowing sections
 
