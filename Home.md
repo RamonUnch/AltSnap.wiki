@@ -119,14 +119,19 @@ User Account Control (UAC) will prompt you to authorize altdrag to run elevated.
 
 **SOLUTION 2: Manual config**
 Parameters for the task:
+
 1) Run as Users and highest priviledge
+
 ![image](https://user-images.githubusercontent.com/74856804/116984761-e083ba80-accb-11eb-8a9b-26f3a201a97d.png)
 
 2) Enable AltDrag autostart even whe disconnected from AC Poser:
+
 ![image](https://user-images.githubusercontent.com/74856804/116984808-eed1d680-accb-11eb-87de-bb640f332f2e.png)
 
 3) Do not kill AltDrag After 3 days!
+
 ![image](https://user-images.githubusercontent.com/74856804/116984999-348e9f00-accc-11eb-9e55-b0780cd7f3c2.png)
 
 4) Add a 10s delay to startup
+
 ![image](https://user-images.githubusercontent.com/74856804/116985409-b5e63180-accc-11eb-89fa-c93a720e6e97.png)
