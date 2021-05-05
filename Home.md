@@ -95,6 +95,12 @@ Finally more blacklists can be found in the AltDrag.ini file:
   click on the title bar. Default: `*|CASCADIA_HOSTING_WINDOW_CLASS` that
   corresponds to the Windows Terminal window.
 
+**List of issues in which blacklist was a solution:** 
+* Question about scroll action: https://github.com/RamonUnch/AltDrag/issues/25
+* Full screen application problems: https://github.com/RamonUnch/AltDrag/issues/32
+* Problem with Fowit reader (fake MDI): https://github.com/RamonUnch/AltDrag/issues/47
+* More scroll problems: https://github.com/RamonUnch/AltDrag/issues/48
+
 ## Advanced
 ## Directly edit AltDrag.ini
 
