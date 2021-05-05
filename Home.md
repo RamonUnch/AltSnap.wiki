@@ -44,6 +44,51 @@ By default when lunching AltDrag, an icon will be displayed in the tray.
 ## Mouse
 ## Keyboard
 ## Blacklists
+Sometime an AltDrag action interacts with a window you do not want.
+For example if you use Alt+Click on a specific window and you do not want
+AltDrag to move the window you can add the window name to the windows
+blacklist. more details below:
+All the list are coma separated and take no spaces before the coma.
+A space can be present in the item itself or before the item.
+
+- Process blacklist: List of programs names for which move/resize from
+  AltDrag as well as the scroll actions are disabled. Example: `Notepad.exe`
+- Windows blacklist: List of windows with the title|class format for which
+  move/resize actions from AltDrag will be disabled
+  Example: `Program Manager|Progman,|Shell_TrayWnd,*|Notepad`
+- Windos that should ignore the scroll action: List of windows with the
+  title|class format that for which the scroll action of AltDrag will not
+  apply. Example: `*|Photoshop`
+- MDIs not to be treated as such: List of windows for which AltDrag will not
+  try to find MDI subwindow. This only applies if the Support MDI is enabled
+  and by default contains `*|PPTFrameClass,*|MMCMainFrame` which correspond to
+  the PowerPoint window and all the Microsoft Management application such as
+  the services.msc windows or the device drivers window.
+- Process not to be paused or killed: Only applies for the Pause and kill
+  action when enabled on Alt+Shift+Pause of Ctrl+Alt+F4,
+  this are program names.
+
+Program names are pretty straightforward to find. However a finer control can
+be done using the window's title|class information; they can be found for a
+specific window using the small target in the identify window section of the
+Blacklist tab. You can include all the possible names by using the `*|class`
+format. This is useful for most programs that have a non-constant title, for
+example notepad's title is actually the name of the file you are currently
+editing.
+The other way around can be used and you can specify title|* which means that
+all the windows that have this title regardless of their class name will be
+blacklisted. This is a much less common usage.
+
+The title can also be empty for example: `|Shell_TrayWnd` corresponds to the
+Windows task bar and has an empty title, just a class name.
+
+Finally more blacklists can be found in the AltDrag.ini file:
+- Snaplist: List of windows with the `name|clas` format to which other windows
+  should snap. By default windows that have no borders cannot be snapped to.
+- MMBLower: List of windows that should not be lowered with mouse middle
+  click on the title bar. Default: `*|CASCADIA_HOSTING_WINDOW_CLASS` that
+  corresponds to the Windows Terminal window.
+
 ## Advanced
 ## Directly edit AltDrag.ini
 
