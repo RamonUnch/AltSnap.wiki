@@ -100,6 +100,7 @@ Finally more blacklists can be found in the AltDrag.ini file:
 * Full screen application problems: https://github.com/RamonUnch/AltDrag/issues/32
 * Problem with Fowit reader (fake MDI): https://github.com/RamonUnch/AltDrag/issues/47
 * More scroll problems: https://github.com/RamonUnch/AltDrag/issues/48
+* Problems with Microsoft Windows Terminal: https://github.com/RamonUnch/AltDrag/issues/11
 
 ## Advanced
 ## Directly edit AltDrag.ini
