@@ -45,8 +45,17 @@ In the tray menu you can select Options and a dialog box with several tabs will 
 The effects of all the options is described in the flowing sections
 
 ## General
+
+https://github.com/RamonUnch/AltDrag/raw/main/HelpImages/GeneralDiag.png
+
 ## Mouse
+
+https://github.com/RamonUnch/AltDrag/raw/main/HelpImages/MouseDiag.png
+
 ## Keyboard
+
+https://github.com/RamonUnch/AltDrag/raw/main/HelpImages/KeyboardDiag.png
+
 ## Blacklists
 Sometime an AltDrag action interacts with a window you do not want.
 For example if you use Alt+Click on a specific window and you do not want
@@ -103,6 +112,9 @@ Finally more blacklists can be found in the AltDrag.ini file:
 * Problems with Microsoft Windows Terminal: https://github.com/RamonUnch/AltDrag/issues/11
 
 ## Advanced
+
+https://github.com/RamonUnch/AltDrag/raw/main/HelpImages/AdvancedDiag.png
+
 ## Directly edit AltDrag.ini
 
 # Solve Common problems
