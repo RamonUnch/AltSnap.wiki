@@ -108,3 +108,25 @@ Finally more blacklists can be found in the AltDrag.ini file:
 * Some windows cannot be moved!
 
 # Setup autostart
+As seen previously you can set up AltDrag to start automatically, however with the default settings the 
+User Account Control (UAC) will prompt you to authorize altdrag to run elevated. You can disable UAC if you really hate to be prompted but it is not necessary as you can solve the problem without disabling UAC by setting up a schedule task. As described in [Issue #52](https://github.com/RamonUnch/AltDrag/issues/52).
+
+**SOLUTION 1: Use my config**
+1) Download this [AltDrag-task.zip](https://github.com/RamonUnch/AltDrag/files/6420180/AltDrag-task.zip) file.
+2) Extract its content: **AltDrag.xml** (also included in AltDrag's directory since 1.43)
+3) In the **Task Scheduler**, select **Action->Import Task...** and select the AltDrag.xml file
+4) Go into the **Actions** tab, double click on the path to AltDrag.exe and Update it.
+
+**SOLUTION 2: Manual config**
+Parameters for the task:
+1) Run as Users and highest priviledge
+![image](https://user-images.githubusercontent.com/74856804/116984761-e083ba80-accb-11eb-8a9b-26f3a201a97d.png)
+
+2) Enable AltDrag autostart even whe disconnected from AC Poser:
+![image](https://user-images.githubusercontent.com/74856804/116984808-eed1d680-accb-11eb-87de-bb640f332f2e.png)
+
+3) Do not kill AltDrag After 3 days!
+![image](https://user-images.githubusercontent.com/74856804/116984999-348e9f00-accc-11eb-9e55-b0780cd7f3c2.png)
+
+4) Add a 10s delay to startup
+![image](https://user-images.githubusercontent.com/74856804/116985409-b5e63180-accc-11eb-89fa-c93a720e6e97.png)
