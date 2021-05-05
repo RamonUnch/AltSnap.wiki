@@ -55,6 +55,8 @@ blacklist. more details below:
 All the list are coma separated and take no spaces before the coma.
 A space can be present in the item itself or before the item.
 
+![Blacklist tab of AltDrag](https://raw.githubusercontent.com/RamonUnch/AltDrag/main/HelpImages/BlacklistDiag.png)
+
 - Process blacklist: List of programs names for which move/resize from
   AltDrag as well as the scroll actions are disabled. Example: `Notepad.exe`
 - Windows blacklist: List of windows with the title|class format for which
