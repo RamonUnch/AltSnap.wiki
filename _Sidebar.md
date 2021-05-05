@@ -1,2 +1,8 @@
-# [General AltDrag usage](https://github.com/RamonUnch/AltDrag/wiki#general-altdrag-usage)
-# 
+## [General AltDrag usage](https://github.com/RamonUnch/AltDrag/wiki#general-altdrag-usage)
+## [Triks you should know](https://github.com/RamonUnch/AltDrag/wiki#tricks-you-should-know)
+## [Configuration](https://github.com/RamonUnch/AltDrag/wiki#configuration)
+### [General](https://github.com/RamonUnch/AltDrag/wiki#general)
+### [Mouse](https://github.com/RamonUnch/AltDrag/wiki#mouse)
+### [Keyboard](https://github.com/RamonUnch/AltDrag/wiki#keyboard)
+### [Blacklist](https://github.com/RamonUnch/AltDrag/wiki#blacklist)
+### [Advanced](https://github.com/RamonUnch/AltDrag/wiki#advanced)
