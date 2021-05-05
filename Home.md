@@ -76,48 +76,48 @@ A space can be present in the item itself or before the item.
 
 ![Blacklist tab of AltDrag](https://raw.githubusercontent.com/RamonUnch/AltDrag/main/HelpImages/BlacklistDiag.png)
 
-- Process blacklist: List of programs names for which move/resize from
+- **Process blacklist:** List of programs names for which move/resize from
   AltDrag as well as the scroll actions are disabled. Example: `Notepad.exe`
-- Windows blacklist: List of windows with the title|class format for which
+- **Windows blacklist:** List of windows with the title|class format for which
   move/resize actions from AltDrag will be disabled
   Example: `Program Manager|Progman,|Shell_TrayWnd,*|Notepad`
-- Windos that should ignore the scroll action: List of windows with the
+- **Windows that should ignore the scroll action:** List of windows with the
   title|class format that for which the scroll action of AltDrag will not
   apply. Example: `*|Photoshop`
-- MDIs not to be treated as such: List of windows for which AltDrag will not
+- **MDIs not to be treated as such:** List of windows for which AltDrag will not
   try to find MDI subwindow. This only applies if the Support MDI is enabled
   and by default contains `*|PPTFrameClass,*|MMCMainFrame` which correspond to
   the PowerPoint window and all the Microsoft Management application such as
   the services.msc windows or the device drivers window.
-- Process not to be paused or killed: Only applies for the Pause and kill
+- **Process not to be paused or killed:** Only applies for the Pause and kill
   action when enabled on Alt+Shift+Pause of Ctrl+Alt+F4,
   this are program names.
 
 Program names are pretty straightforward to find. However a finer control can
-be done using the window's title|class information; they can be found for a
+be done using the window's `title|class` information; they can be found for a
 specific window using the small target in the identify window section of the
 Blacklist tab. You can include all the possible names by using the `*|class`
 format. This is useful for most programs that have a non-constant title, for
-example notepad's title is actually the name of the file you are currently
+example notepads title is actually the name of the file you are currently
 editing.
-The other way around can be used and you can specify title|* which means that
-all the windows that have this title regardless of their class name will be
+The other way around can be used and you can specify `title|*` which means that
+all the windows that have this title regardless of their `class` name will be
 blacklisted. This is a much less common usage.
 
 The title can also be empty for example: `|Shell_TrayWnd` corresponds to the
 Windows task bar and has an empty title, just a class name.
 
-Finally more blacklists can be found in the AltDrag.ini file:
-- Snaplist: List of windows with the `name|clas` format to which other windows
+Finally more blacklists can be found in the `AltDrag.ini` file:
+- **Snaplist:** List of windows with the `name|clas` format to which other windows
   should snap. By default windows that have no borders cannot be snapped to.
-- MMBLower: List of windows that should not be lowered with mouse middle
+- **MMBLower:** List of windows that should not be lowered with mouse middle
   click on the title bar. Default: `*|CASCADIA_HOSTING_WINDOW_CLASS` that
   corresponds to the Windows Terminal window.
 
 **List of issues in which blacklist was a solution:** 
 * Question about scroll action: https://github.com/RamonUnch/AltDrag/issues/25
 * Full screen application problems: https://github.com/RamonUnch/AltDrag/issues/32
-* Problem with Fowit reader (fake MDI): https://github.com/RamonUnch/AltDrag/issues/47
+* Problem with Foxit PDF reader (fake MDI): https://github.com/RamonUnch/AltDrag/issues/47
 * More scroll problems: https://github.com/RamonUnch/AltDrag/issues/48
 * Problems with Microsoft Windows Terminal: https://github.com/RamonUnch/AltDrag/issues/11
 
@@ -143,11 +143,11 @@ User Account Control (UAC) will prompt you to authorize altdrag to run elevated.
 **SOLUTION 2: Manual config**
 Parameters for the task:
 
-1) Run as Users and highest priviledge
+1) Run as Users and highest privilege
 
 ![image](https://user-images.githubusercontent.com/74856804/116984761-e083ba80-accb-11eb-8a9b-26f3a201a97d.png)
 
-2) Enable AltDrag autostart even whe disconnected from AC Poser:
+2) Enable AltDrag autostart even when disconnected from AC Poser:
 
 ![image](https://user-images.githubusercontent.com/74856804/116984808-eed1d680-accb-11eb-87de-bb640f332f2e.png)
 
@@ -155,6 +155,6 @@ Parameters for the task:
 
 ![image](https://user-images.githubusercontent.com/74856804/116984999-348e9f00-accc-11eb-9e55-b0780cd7f3c2.png)
 
-4) Add a 10s delay to startup
+4) Add a 10s delay to startup to avoid AltDrag being lunched before the session fully initialized.
 
 ![image](https://user-images.githubusercontent.com/74856804/116985409-b5e63180-accc-11eb-89fa-c93a720e6e97.png)
