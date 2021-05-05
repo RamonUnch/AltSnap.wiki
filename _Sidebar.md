@@ -6,3 +6,5 @@
 ### [Keyboard](https://github.com/RamonUnch/AltDrag/wiki#keyboard)
 ### [Blacklist](https://github.com/RamonUnch/AltDrag/wiki#blacklist)
 ### [Advanced](https://github.com/RamonUnch/AltDrag/wiki#advanced)
+## [Solve common problems](https://github.com/RamonUnch/AltDrag/wiki#solve-common-problems)
+## [Setup autostart](https://github.com/RamonUnch/AltDrag/wiki#setup-autostart)
