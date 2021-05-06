@@ -1,4 +1,5 @@
 Original AltDrag Documentation: https://stefansundin.github.io/altdrag/doc/
+
 Download latest build here: https://github.com/RamonUnch/AltDrag/releases
 
 # General AltDrag usage
