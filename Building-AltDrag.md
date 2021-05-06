@@ -1,0 +1,1 @@
+AltDrag builds with gcc, I use Mingw-w64 (for i686). Just install the latest version (I use gcc 8.1) and lunch mk.bat
