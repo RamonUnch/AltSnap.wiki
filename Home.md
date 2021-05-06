@@ -45,8 +45,8 @@ In the tray menu you can select Options and a dialog box with several tabs will 
 The effects of all the options is described in the flowing sections
 
 ## General
-* The first thing you may want to modify in this section is the **Language**.
-If you want windows to be automatically focused when you drag them (like when you drag them via the title bar), 
+* The first thing you may want to modify in this section is the **Language**. If you think that a translation needs improvement or if you want to make a new translation have a loock at [Issue #32](https://github.com/RamonUnch/AltDrag/issues/35).
+* If you want windows to be automatically focused when you drag them (like when you drag them via the title bar), 
 then you probably want to check the first option Focus Windows when dragging, this way you will not need to press Ctrl.
 * If you do not want windows to automatically *snap* to fill a fraction of the monitor when you drag it towards the edges, then disable the **Mimic Aero Snap** option. The threshold from the monitor edge at which snapping occures can be changed in the [Advanced](https://github.com/RamonUnch/AltDrag/wiki#advanced) tab
 * For Windows 8 and below only you can check the **Scroll inactive windows** option. It is useless on Windows 10 because it is built in by default in the OS.
@@ -54,9 +54,11 @@ then you probably want to check the first option Focus Windows when dragging, th
 * If you do not use desktop composition under Windows Vista/7 or below, then for improved performances you can uncheck the **Drag full windows** option. In this case only a hollow square will be displayed when moving a window.
 * By default AltDrag does **resize all the windows**. If you want AltDrag to resize only windows that are designed to, you can uncheck this option. 
 * the **Snap windows edges** drop-list option serves to select how windows borders will sanp to *screen borders* and possibly *outside of windows* or finally even *inside windows*. The option can be disabled and all edge-to-edge snapping can be enabled by holding Shift for the movement. The threshold in pixels for which snapping should occure can be set in the [Advanced](https://github.com/RamonUnch/AltDrag/wiki#advanced) tab.
-* By default when you resize a window (with 
+* By default when you resize a window from the central region, the windows resizes in **all directions**. This can be changed to the **bottom-right** mode or into a **Move window**.
 
 ![](https://github.com/RamonUnch/AltDrag/raw/main/HelpImages/GeneralDiag.png)
+
+* You can finally ask AltDrag to automatically start at logon. Checking the option will add AltDrag to `HKCUSOFTWARE\Microsoft\Windows\CurrentVersion\Run`, If you want you can check Hide tray and.or Elevate to administrator privilege. In this case you will be prompted by the *User Account Control* (UAC) if you have not disable it. See [**Setup autostart**](https://github.com/RamonUnch/AltDrag/wiki#setup-autostart) section fore more options.
 
 ## Mouse
 
