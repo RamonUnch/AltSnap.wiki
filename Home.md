@@ -113,6 +113,7 @@ Finally more blacklists can be found in the `AltDrag.ini` file:
 - **MMBLower:** List of windows that should not be lowered with mouse middle
   click on the title bar. Default: `*|CASCADIA_HOSTING_WINDOW_CLASS` that
   corresponds to the Windows Terminal window.
+- **SSizeMove:** List of windows to which the WM_ENTERSIZEMOVE / WM_EXITSIZEMOVE will not be sent. This is usefull for some buggy applications such as iTunes. Keep the default value (`*|iTunes`), unless you know what you are doing.
 
 **List of issues in which blacklist was a solution:** 
 * Question about scroll action: https://github.com/RamonUnch/AltDrag/issues/25
