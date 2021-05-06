@@ -7,7 +7,7 @@ Note that those tricks are mostly the same than for the Original AltDrag
   window to front, or configure AltDrag to do that automatically.
 * AltDrag will mimic **Aero Snap** by default, so try dragging windows to the
   edges of your monitor. Corners work too!
-* If you use multiple monitors****, you can hold Ctrl or Shift while dragging to
+* If you use **multiple monitors**, you can hold Ctrl or Shift while dragging to
   **trap the window within the current monitor**. This is particularly useful if
   you want to Aero Snap at edges between monitors.
 * While dragging, **windows borders will snap to each-other**. This behavior can
