@@ -65,6 +65,21 @@ then you probably want to check the first option Focus Windows when dragging, th
 * You can finally ask AltDrag to automatically start at logon. Checking the option will add AltDrag to `HKCUSOFTWARE\Microsoft\Windows\CurrentVersion\Run`, If you want you can check Hide tray and.or Elevate to administrator privilege. In this case you will be prompted by the *User Account Control* (UAC) if you have not disable it. See [**Setup autostart**](https://github.com/RamonUnch/AltDrag/wiki#setup-autostart) section fore more options.
 
 ## Mouse
+As seen below you can select the action for each mouse button in a drop list. Only 5 buttons are supported because of a limitation of the Window API. For each button an action can be chosen among the folowing list:
+
+* Move Window
+* Resize Window
+* Close Window
+* Kill Program
+* Minimize window
+* Maximize window
+* Lower window
+* Roll/Unroll window
+* Toggle always on top
+* Toggle borderless
+* Center window on screen
+* Action menu
+* Nothing
 
 ![](https://github.com/RamonUnch/AltDrag/raw/main/HelpImages/MouseDiag.png)
 
