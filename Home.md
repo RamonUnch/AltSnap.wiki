@@ -155,13 +155,14 @@ There are some known bugs that cannot be fixed by modifying AltDrag, as well as 
 ### Some windows cannot be moved!
 This is a common issue and the reason is that with Windows Vista and later you can have a window in your current user desktop that is elevated to administrator privilege. Those windows will capture the input without AltDrag being informed. This is a very good idea because it means that all normal programs will be unable to check the passwords you type in your admin programs.
 
-If you want to be able to move the elevated windows with AltDrag you need to run it **elevated**. You can do this temporarly by using the "Elevate" option in the tray menu (the UAC will prompt you). You can also do it automatically when AltDrag starts in the Geneal tab.
+If you want to be able to move the elevated windows with AltDrag you need to run it **elevated**. You can do this temporarily by using the "Elevate" option in the tray menu (the UAC will prompt you). You can also do it automatically when AltDrag starts in the Geneal tab.
 
 ### AltDrag does not save my settings!
 This is probably for the same reason as above. By default AltDrag will install in your `%AppData%` directory, but maby of you will prefer to install it in the `Program Files (x86)` directory. In this later case you need AltDrag tio be run Elevated yf you want to edit the config, because it is for now saved as AltDrag.ini in the AltDrag directory.
 
 ### Scrolling fast makes the computer beep!
 This may occur like with the original AltDrag, only with Windows 8 and below when you enabled the **Scroll inactive windows** option. I do not know a good way to fix the problem. however the beep sound can be removed using the following reg teak:
+
 ```
 ; Disables the system beep sound
 ; Copy paste this text in notepad, 
@@ -177,7 +178,27 @@ You can also use this command in the command prompt (not admin):
 REG add "HKCU\Control Panel\Sound" /v Beep /t REG_SZ /d No /f
 ```
 
-### Sometime AltDrag stops working
+### Accelerators are invisible in the action menu.
+By default since Windows XP Microsoft decided to hide the accelerators keys in all the menu and dialog boxes unless you press the Alt key.
+This is very annoying for all the options you did not learn by heart using older windows and this is also a problem for newer programs.
+If you want to be able to see the accelerator keys underlined in the action menu, the only way id to enable the global setting to see all accelerators underlined. You can use this reg:
+```
+; Enables the underline display of accelerators/shortcut keys.
+; Copy paste this text in notepad, 
+; then save the file with the .reg extension and double-click it.
+Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Control Panel\Accessibility\Keyboard Preference]
+"On"="1"
+```
+Or the following in the command prompt
+```
+REG add "HKCU\Control Panel\Accessibility\Keyboard Preference" /v On /t REG_SZ /d 1 /f
+```
+
+You will then see the shortcut keys with an underline:
+![Action Menu with underlined shortcuts](https://raw.githubusercontent.com/RamonUnch/AltDrag/main/HelpImages/ActionMenu.png)
+You then just have to hit the corresponding key to activate the option, ie: the 'T key' to toggle the Always on top state.
 
 # Setup autostart
 As seen previously you can set up AltDrag to start automatically, however with the default settings the 
