@@ -152,6 +152,9 @@ Finally more blacklists can be found in the `AltDrag.ini` file:
 # Solve Common problems
 There are some known bugs that cannot be fixed by modifying AltDrag, as well as some bugs that I still have no no clues on how to fix. Here is a list of the most common problems encountered by my users and how to fix them.
 
+### AltDrag interacts with some programs!
+If you are using complex shortcuts implying Alt+clicks or Alt+scroll wheel in a program you probably want to blacklist it so that AltDrag does not interact with it. See the above [Blacklists](https://github.com/RamonUnch/AltDrag/wiki#blacklists) section for more details. Also keep in mind that you can disable temporary AltDrag if you are playing a game, and you can use the Win Key as a hotkey or even a two key combo to minimize interactions with other programs shortcut.
+
 ### Some windows cannot be moved!
 This is a common issue and the reason is that with Windows Vista and later you can have a window in your current user desktop that is elevated to administrator privilege. Those windows will capture the input without AltDrag being informed. This is a very good idea because it means that all normal programs will be unable to check the passwords you type in your admin programs.
 
@@ -199,6 +202,12 @@ REG add "HKCU\Control Panel\Accessibility\Keyboard Preference" /v On /t REG_SZ /
 You will then see the shortcut keys with an underline:
 ![Action Menu with underlined shortcuts](https://raw.githubusercontent.com/RamonUnch/AltDrag/main/HelpImages/ActionMenu.png)
 You then just have to hit the corresponding key to activate the option, ie: the 'T key' to toggle the Always on top state.
+
+### I only got one mouse button how can I move and resize a window?
+If you want a **single click configuration** there are two options:
+1) Set the **Center resize mode** to **Move** in the General config tab and set the action of your click to **Resize**. In this case the window will move when you Alt+click on its central fraction and will be resized on the sides/corners. You also probably want to increase the **Center Fraction** value in the Advanced tab.
+2) The other way is to use the **Invert move and resize action with:** option in the Keyboard tab. You can then for example use Alt and Win keys as hotkeys and set the invert key to Win key. In this case using Win+Click will resize and Alt+Click will move. This is just an example!
+
 
 # Setup autostart
 As seen previously you can set up AltDrag to start automatically, however with the default settings the 
