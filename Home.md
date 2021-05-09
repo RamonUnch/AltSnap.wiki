@@ -60,11 +60,12 @@ then you probably want to check the first option Focus Windows when dragging, th
 * the **Snap windows edges** drop-list option serves to select how windows borders will sanp to *screen borders* and possibly *outside of windows* or finally even *inside windows*. The option can be disabled and all edge-to-edge snapping can be enabled by holding Shift for the movement. The threshold in pixels for which snapping should occure can be set in the [Advanced](https://github.com/RamonUnch/AltDrag/wiki#advanced) tab.
 * By default when you resize a window from the central region, the windows resizes in **all directions**. This can be changed to the **bottom-right** mode or into a **Move window**.
 
-![](https://github.com/RamonUnch/AltDrag/raw/main/HelpImages/GeneralDiag.png)
+![General Tab](https://github.com/RamonUnch/AltDrag/raw/main/HelpImages/GeneralDiag.png)
 
 * You can finally ask AltDrag to automatically start at logon. Checking the option will add AltDrag to `HKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\Run`, If you want you can check Hide tray and.or Elevate to administrator privilege. In this case you will be prompted by the *User Account Control* (UAC) if you have not disable it. See [**Setup autostart**](https://github.com/RamonUnch/AltDrag/wiki#setup-autostart) section fore more options.
 
 ## Mouse
+### Mouse actions
 As seen below you can select the action for each mouse button in a drop list. Only 5 buttons are supported because of a limitation of the Window API. For each button an action can be chosen among the following list:
 
 * **Move Window:** default for the left click. If you double-click it will Maximize/restore the pointed window, If you add shift while doubleclicking, it will roll/unroll windos, and if you add Ctrl, it will minimize the window.
@@ -81,7 +82,7 @@ As seen below you can select the action for each mouse button in a drop list. On
 * **Action menu:** If you want to have all the above options available use this one: It will popup a menu with all previously listed options.
 * **Nothing**
 
-![](https://github.com/RamonUnch/AltDrag/raw/main/HelpImages/MouseDiag.png)
+![Mouse Tab](https://github.com/RamonUnch/AltDrag/raw/main/HelpImages/MouseDiag.png)
 
 For the scroll wheel, an action can be selected too but the options are not all the same:
 * **Alt+Tab:**
@@ -92,9 +93,16 @@ For the scroll wheel, an action can be selected too but the options are not all 
 * **Maximize window:**
 * **Nothing**
 
+You then got a couple more options. You can check the 
+* **Lower windows by middle clicking on titlebars**, again use Shift modifier to minimize.
+* **Roll/Unroll windows with Alt+Scroll on title bars**. behaves like the corresponding scroll action, scroll up will roll and scroll down will unroll.
+
+### Ativate with click
+This version of AltDrag allows to be activated with a mouse button. You can check the buttons you want to use, however be careful as the button will be reserved by AltDrag if it is checked. This is why I recommend using only extended buttons. Another notable feature is that if the button is also setup for an action, the action will then automatically performed upon its press. so if you set for exemple Mouse Button 4 to Move window and as an activator (hotclikc) then you simply will need to press the Mouse button 4 in order to move a window.
+
 ## Keyboard
 
-![](https://github.com/RamonUnch/AltDrag/raw/main/HelpImages/KeyboardDiag.png)
+![Keyboard Tab](https://github.com/RamonUnch/AltDrag/raw/main/HelpImages/KeyboardDiag.png)
 
 ## Blacklists
 Sometime an AltDrag action interacts with a window you do not want.
@@ -104,7 +112,7 @@ blacklist. more details below:
 All the list are coma separated and take no spaces before the coma.
 A space can be present in the item itself or before the item.
 
-![Blacklist tab of AltDrag](https://raw.githubusercontent.com/RamonUnch/AltDrag/main/HelpImages/BlacklistDiag.png)
+![Blacklist Tab](https://raw.githubusercontent.com/RamonUnch/AltDrag/main/HelpImages/BlacklistDiag.png)
 
 - **Process blacklist:** List of programs names for which move/resize from
   AltDrag as well as the scroll actions are disabled. Example: `Notepad.exe`
@@ -154,7 +162,7 @@ Finally more blacklists can be found in the `AltDrag.ini` file:
 
 ## Advanced
 
-![](https://github.com/RamonUnch/AltDrag/raw/main/HelpImages/AdvancedDiag.png)
+![Advanced Tab](https://github.com/RamonUnch/AltDrag/raw/main/HelpImages/AdvancedDiag.png)
 
 ## Directly edit AltDrag.ini
 
@@ -209,7 +217,9 @@ REG add "HKCU\Control Panel\Accessibility\Keyboard Preference" /v On /t REG_SZ /
 ```
 
 You will then see the shortcut keys with an underline:
+
 ![Action Menu with underlined shortcuts](https://raw.githubusercontent.com/RamonUnch/AltDrag/main/HelpImages/ActionMenu.png)
+
 You then just have to hit the corresponding key to activate the option, ie: the 'T key' to toggle the Always on top state.
 
 ### Window size is not restored when dragging out of maximized state
