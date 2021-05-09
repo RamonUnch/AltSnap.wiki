@@ -67,21 +67,30 @@ then you probably want to check the first option Focus Windows when dragging, th
 ## Mouse
 As seen below you can select the action for each mouse button in a drop list. Only 5 buttons are supported because of a limitation of the Window API. For each button an action can be chosen among the following list:
 
-* Move Window
-* Resize Window
-* Close Window
-* Kill Program
-* Minimize window
-* Maximize window
-* Lower window
-* Roll/Unroll window
-* Toggle always on top
-* Toggle borderless
-* Center window on screen
-* Action menu
-* Nothing
+* **Move Window:** default for the left click. If you double-click it will Maximize/restore the pointed window, If you add shift while doubleclicking, it will roll/unroll windos, and if you add Ctrl, it will minimize the window.
+* **Resize Window:** default for the right click. If you double-click it will Aero-Snap the windows on the current monitor depending on where you doubleclicked on the windows. If you add Shift for the double-click it will extend the doubleclikced side/border to the nereast monitor side. if you doubleclick in the centerfacttion with Ctrl modifier it will maximize/restore the window.
+* **Close Window:** behaves like clicking on the close button of the window, if you add
+* **Kill Program:** directly kills the program, use with caution!!!
+* **Minimize window:** behaves like clicking on the minimize button in the window.
+* **Maximize window:** Maximize/restore the mointed window; if you press Shift it will minimize the window instead (default for middle click).
+* **Lower window:** pushes the window to the back; if you press shift it will minimize the window instead.
+* **Roll/Unroll window:** Roll/unroll the windows in its title bar.
+* **Toggle always on top:** Forces a window to be always on top of others, click again to disable.
+* **Toggle borderless:** Remove the windows borders and titlebar. Use Shift if you want to only remove title bar and not the resizing borders.
+* **Center window on screen:** Center the clicked window on the monitor in which the cursor is.
+* **Action menu:** If you want to have all the above options available use this one: It will popup a menu with all previously listed options.
+* **Nothing**
 
 ![](https://github.com/RamonUnch/AltDrag/raw/main/HelpImages/MouseDiag.png)
+
+For the scroll wheel, an action can be selected too but the options are not all the same:
+* **Alt+Tab:**
+* **Volume:**
+* **Transparency:** 
+* **Lower window:**
+* **Roll/Unroll window:**
+* **Maximize window:**
+* **Nothing**
 
 ## Keyboard
 
