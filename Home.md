@@ -203,6 +203,19 @@ You will then see the shortcut keys with an underline:
 ![Action Menu with underlined shortcuts](https://raw.githubusercontent.com/RamonUnch/AltDrag/main/HelpImages/ActionMenu.png)
 You then just have to hit the corresponding key to activate the option, ie: the 'T key' to toggle the Always on top state.
 
+### Window size is not restored when dragging out of maximized state
+This can happen if the the restore/minimize animation is enabled. If you want to fix the problem you need to disable this animation.
+In general it should not be enabled by default under latest windows, but it may occur on older versions. To disable use this reg:
+```
+; Disables the minimize/restore animation.
+; Copy paste this text in notepad, 
+; then save the file with the .reg extension and double-click it.
+REGEDIT4
+
+[HKEY_CURRENT_USER\Control Panel\Desktop\WindowMetrics]
+"MinAnimate"="0"
+```
+
 ### I only got one mouse button how can I move and resize a window?
 If you want a **single click configuration** there are two options:
 1) Set the **Center resize mode** to **Move** in the General config tab and set the action of your click to **Resize**. In this case the window will move when you Alt+click on its central fraction and will be resized on the sides/corners. You also probably want to increase the **Center Fraction** value in the Advanced tab.
