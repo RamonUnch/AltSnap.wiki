@@ -2,11 +2,21 @@ Original AltDrag Documentation: https://stefansundin.github.io/altdrag/doc/
 
 Download latest build here: https://github.com/RamonUnch/AltDrag/releases
 
+Use chocolatey package: https://chocolatey.org/packages/altdrag
+
+After [installing chocolatey](https://chocolatey.org/install) use the command prompt as follow:
+```
+choco install altdarg
+choco upgrade altdrag
+choco uninstall altdrag
+```
+If you want to install/upgrade or uninstall altdrag.
+
 # General AltDrag usage
 # Tricks you should know
 Note that those tricks are mostly the same than for the Original AltDrag
-* AltDrag will not bring windows to front by default. Press Ctrl to bring the
-  window to front, or configure AltDrag to do that automatically.
+* AltDrag will not bring windows to front by default. **Press Ctrl to bring the
+  window to front**, or configure AltDrag to do that automatically.
 * AltDrag will mimic **Aero Snap** by default, so try dragging windows to the
   edges of your monitor. Corners work too!
 * If you use **multiple monitors**, you can hold Ctrl or Shift while dragging to
@@ -17,13 +27,13 @@ Note that those tricks are mostly the same than for the Original AltDrag
   dragging to force windows borders to snap to each other.
 * If you have automatic snapping enabled, you can temporarily disable it by
   pressing the space bar while dragging.
-* If you are moving a window you can press the right mouse button to toggle
-  the maximized state.
+* If you are moving a window you can press the right mouse button to **toggle
+  the maximized state**.
 * If you use the scroll wheel to change the volume, you can hold shift to
   increase the rate the volume is changed. If you use the scroll wheel to
   change the transparency, you can hold shift to decrease the rate the
   transparency is changed.
-* If you have Scroll inactive windows enabled, you can hold the Shift key to
+* If you have **Scroll inactive windows** enabled, you can hold the Shift key to
   scroll horizontally. Note that this requires that the program has support
   for normal horizontal mouse wheel scrolling, which not all programs have.
 * If you can't move a particular window, try **elevating AltDrag**.
@@ -45,19 +55,22 @@ By default when lunching AltDrag, an icon will be displayed in the tray.
 2) Icon can be right-clicked to display a menu
 3) Icon can be middle-clicked to open the AltDrag.ini file (Advanced users only).
 
-In the tray menu you can select Options and a dialog box with several tabs will open. 
-The effects of all the options is described in the flowing sections
+* In the tray menu, the topmost option is to **Enable/Disable** AltDrag.
+* You can also **hide the tray**. If you want the tray back, lunch AltDrag again.
+* You can also **Elevate** AltDrag to administrator privilege until next restart.
+* You can select the **Configure** or **About** option and a dialog box with several tabs will open. See next section for more details.
+* Finally you can **Exit** AltDrag.
 
 ## General
-* The first thing you may want to modify in this section is the **Language**. If you think that a translation needs improvement or if you want to make a new translation have a loock at [Issue #32](https://github.com/RamonUnch/AltDrag/issues/35).
+* The first thing you may want to modify in this section is the **Language**. If you think that a translation needs improvement or if you want to make a new translation have a look at [Issue #32](https://github.com/RamonUnch/AltDrag/issues/35).
 * If you want windows to be automatically focused when you drag them (like when you drag them via the title bar), 
 then you probably want to check the first option Focus Windows when dragging, this way you will not need to press Ctrl.
-* If you do not want windows to automatically *snap* to fill a fraction of the monitor when you drag it towards the edges, then disable the **Mimic Aero Snap** option. The threshold from the monitor edge at which snapping occures can be changed in the [Advanced](https://github.com/RamonUnch/AltDrag/wiki#advanced) tab
+* If you do not want windows to automatically *snap* to fill a fraction of the monitor when you drag it towards the edges, then disable the **Mimic Aero Snap** option. The threshold from the monitor edge at which snapping occurs can be changed in the [Advanced](https://github.com/RamonUnch/AltDrag/wiki#advanced) tab
 * For Windows 8 and below only you can check the **Scroll inactive windows** option. It is useless on Windows 10 because it is built in by default in the OS.
 * You can enable/disabl the support of Multiple Document Interfaces (MDI) using the **MDI support** option see [Issue #47](https://github.com/RamonUnch/AltDrag/issues/47#issuecomment-811687029) for more details.
 * If you do not use desktop composition under Windows Vista/7 or below, then for improved performances you can uncheck the **Drag full windows** option. In this case only a hollow square will be displayed when moving a window.
 * By default AltDrag does **resize all the windows**. If you want AltDrag to resize only windows that are designed to, you can uncheck this option. 
-* the **Snap windows edges** drop-list option serves to select how windows borders will sanp to *screen borders* and possibly *outside of windows* or finally even *inside windows*. The option can be disabled and all edge-to-edge snapping can be enabled by holding Shift for the movement. The threshold in pixels for which snapping should occure can be set in the [Advanced](https://github.com/RamonUnch/AltDrag/wiki#advanced) tab.
+* the **Snap windows edges** drop-list option serves to select how windows borders will snap to *screen borders* and possibly *outside of windows* or finally even *inside windows*. The option can be disabled and all edge-to-edge snapping can be enabled by holding Shift for the movement. The threshold in pixels for which snapping should occur can be set in the [Advanced](https://github.com/RamonUnch/AltDrag/wiki#advanced) tab.
 * By default when you resize a window from the central region, the windows resizes in **all directions**. This can be changed to the **bottom-right** mode or into a **Move window**.
 
 ![General Tab](https://github.com/RamonUnch/AltDrag/raw/main/HelpImages/GeneralDiag.png)
@@ -68,16 +81,16 @@ then you probably want to check the first option Focus Windows when dragging, th
 ### Mouse actions
 As seen below you can select the action for each mouse button in a drop list. Only 5 buttons are supported because of a limitation of the Window API. For each button an action can be chosen among the following list:
 
-* **Move Window:** default for the left click. If you double-click it will Maximize/restore the pointed window, If you add shift while doubleclicking, it will roll/unroll windos, and if you add Ctrl, it will minimize the window.
-* **Resize Window:** default for the right click. If you double-click it will Aero-Snap the windows on the current monitor depending on where you doubleclicked on the windows. If you add Shift for the double-click it will extend the doubleclikced side/border to the nereast monitor side. if you doubleclick in the centerfacttion with Ctrl modifier it will maximize/restore the window.
+* **Move Window:** default for the left click. If you double-click it will Maximize/restore the pointed window, If you add shift while double-clicking, it will roll/unroll the window, and if you add Ctrl, it will minimize the window.
+* **Resize Window:** default for the right click. If you double-click it will Aero-Snap the windows on the current monitor depending on where you double-clicked on the window. If you add Shift for the double-click it will extend the double-clikced side/border to the nearest monitor side. If you double-click in the center fraction with Ctrl modifier it will maximize/restore the window.
 * **Close Window:** behaves like clicking on the close button of the window, if you add
 * **Kill Program:** directly kills the program, use with caution!!!
 * **Minimize window:** behaves like clicking on the minimize button in the window.
-* **Maximize window:** Maximize/restore the mointed window; if you press Shift it will minimize the window instead (default for middle click).
+* **Maximize window:** Maximize/restore the pointed window; if you press Shift it will minimize the window instead (default for middle click).
 * **Lower window:** pushes the window to the back; if you press shift it will minimize the window instead.
 * **Roll/Unroll window:** Roll/unroll the windows in its title bar.
 * **Toggle always on top:** Forces a window to be always on top of others, click again to disable.
-* **Toggle borderless:** Remove the windows borders and titlebar. Use Shift if you want to only remove title bar and not the resizing borders.
+* **Toggle borderless:** Remove the windows borders and title bar. Use Shift if you want to only remove title bar and not the resizing borders.
 * **Center window on screen:** Center the clicked window on the monitor in which the cursor is.
 * **Action menu:** If you want to have all the above options available use this one: It will popup a menu with all previously listed options.
 * **Nothing**
@@ -97,8 +110,8 @@ You then got a couple more options. You can check the
 * **Lower windows by middle clicking on titlebars**, again use Shift modifier to minimize.
 * **Roll/Unroll windows with Alt+Scroll on title bars**. behaves like the corresponding scroll action, scroll up will roll and scroll down will unroll.
 
-### Ativate with click
-This version of AltDrag allows to be activated with a mouse button. You can check the buttons you want to use, however be careful as the button will be reserved by AltDrag if it is checked. This is why I recommend using only extended buttons. Another notable feature is that if the button is also setup for an action, the action will then automatically performed upon its press. so if you set for exemple Mouse Button 4 to Move window and as an activator (hotclikc) then you simply will need to press the Mouse button 4 in order to move a window.
+### Activate with click
+This version of AltDrag allows to be activated with a mouse button. You can check the buttons you want to use, however be careful as the button will be reserved by AltDrag if it is checked. This is why I recommend using only extended buttons. Another notable feature is that if the button is also setup for an action, the action will then automatically performed upon its press. so if you set for example Mouse Button 4 to Move window and as an activator (Hotclikc) then you simply will need to press the Mouse button 4 in order to move a window.
 
 ## Keyboard
 
@@ -143,15 +156,15 @@ all the windows that have this title regardless of their `class` name will be
 blacklisted. This is a much less common usage.
 
 The title can also be empty for example: `|Shell_TrayWnd` corresponds to the
-Windows task bar and has an empty title, just a class name.
+Windows task bar and has an empty title.
 
 Finally more blacklists can be found in the `AltDrag.ini` file:
-- **Snaplist:** List of windows with the `name|clas` format to which other windows
+- **Snaplist:** List of windows with the `name|class` format to which other windows
   should snap. By default windows that have no borders cannot be snapped to.
 - **MMBLower:** List of windows that should not be lowered with mouse middle
   click on the title bar. Default: `*|CASCADIA_HOSTING_WINDOW_CLASS` that
   corresponds to the Windows Terminal window.
-- **SSizeMove:** List of windows to which the WM_ENTERSIZEMOVE / WM_EXITSIZEMOVE will not be sent. This is usefull for some buggy applications such as iTunes. Keep the default value (`*|iTunes`), unless you know what you are doing.
+- **SSizeMove:** List of windows to which the WM_ENTERSIZEMOVE / WM_EXITSIZEMOVE messages will not be sent. This is useful for some buggy applications such as iTunes. Keep the default value (`*|iTunes`), unless you know what you are doing.
 
 **List of issues in which blacklist was a solution:** 
 * Question about scroll action: https://github.com/RamonUnch/AltDrag/issues/25
@@ -175,10 +188,10 @@ If you are using complex shortcuts implying Alt+clicks or Alt+scroll wheel in a 
 ### Some windows cannot be moved!
 This is a common issue and the reason is that with Windows Vista and later you can have a window in your current user desktop that is elevated to administrator privilege. Those windows will capture the input without AltDrag being informed. This is a very good idea because it means that all normal programs will be unable to check the passwords you type in your admin programs.
 
-If you want to be able to move the elevated windows with AltDrag you need to run it **elevated**. You can do this temporarily by using the "Elevate" option in the tray menu (the UAC will prompt you). You can also do it automatically when AltDrag starts in the Geneal tab.
+If you want to be able to move the elevated windows with AltDrag you need to run it **elevated**. You can do this temporarily by using the "Elevate" option in the tray menu (the UAC will prompt you). You can also do it automatically when AltDrag starts in the General tab.
 
 ### AltDrag does not save my settings!
-This is probably for the same reason as above. By default AltDrag will install in your `%AppData%` directory, but maby of you will prefer to install it in the `Program Files (x86)` directory. In this later case you need AltDrag tio be run Elevated yf you want to edit the config, because it is for now saved as AltDrag.ini in the AltDrag directory.
+This is probably for the same reason as above. By default AltDrag will install in your `%AppData%` directory, but many of you will prefer to install it in the `Program Files (x86)` directory. In this later case you need AltDrag to be run Elevated if you want to edit the config, because it is for now saved as AltDrag.ini in the AltDrag directory.
 
 ### Scrolling fast makes the computer beep!
 This may occur like with the original AltDrag, only with Windows 8 and below when you enabled the **Scroll inactive windows** option. I do not know a good way to fix the problem. however the beep sound can be removed using the following reg teak:
@@ -243,7 +256,7 @@ If you want a **single click configuration** there are two options:
 
 # Setup autostart
 As seen previously you can set up AltDrag to start automatically, however with the default settings the 
-User Account Control (UAC) will prompt you to authorize altdrag to run elevated. You can disable UAC if you really hate to be prompted but it is not necessary as you can solve the problem without disabling UAC by setting up a schedule task. As described in [Issue #52](https://github.com/RamonUnch/AltDrag/issues/52).
+User Account Control (UAC) will prompt you to authorize AltDrag to run elevated. You can disable UAC if you really hate to be prompted but it is not necessary as you can solve the problem without disabling UAC by setting up a schedule task. As described in [Issue #52](https://github.com/RamonUnch/AltDrag/issues/52).
 
 **SOLUTION 1: Use my config**
 1) Download this [AltDrag-task.zip](https://github.com/RamonUnch/AltDrag/files/6420180/AltDrag-task.zip) file.
