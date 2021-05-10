@@ -98,12 +98,12 @@ As seen below you can select the action for each mouse button in a drop list. On
 ![Mouse Tab](https://github.com/RamonUnch/AltDrag/raw/main/HelpImages/MouseDiag.png)
 
 For the scroll wheel, an action can be selected too but the options are not all the same:
-* **Alt+Tab:**
-* **Volume:**
-* **Transparency:** 
-* **Lower window:**
-* **Roll/Unroll window:**
-* **Maximize window:**
+* **Alt+Tab:** will let you use the scroll wheel to switch focus between windows. It is similar to the Alt+Tab shortcut with the difference that it supports MDI windows and also ignores all the minimized windows.
+* **Volume:** changes the global volume for windows Vista and later and only changes the waveOut volume for windows XP and below. Use Shift if you want to increase the rate at which the volume is changed.
+* **Transparency:** Adjust the transparency of the pointed window with the wheel. Use shift to decrease the rate at which transparency changes. This action requires Windows 2000 or later and can be more finely configured by [editing the ini file](https://github.com/RamonUnch/AltDrag/wiki#directly-edit-altdragini).
+* **Lower window:** Lower the window on scroll down, pushes the window to the front with wheel Up, use shift to minimize/maximize.
+* **Roll/Unroll window:** roll the window in its title bar with wheel up and unroll on wheel down.
+* **Maximize window:** Wheel up will maximize the window, wheel down will restore a maximized window and minimize a normal window.
 * **Nothing**
 
 You then got a couple more options. You can check the 
@@ -114,8 +114,17 @@ You then got a couple more options. You can check the
 This version of AltDrag allows to be activated with a mouse button. You can check the buttons you want to use, however be careful as the button will be reserved by AltDrag if it is checked. This is why I recommend using only extended buttons. Another notable feature is that if the button is also setup for an action, the action will then automatically performed upon its press. so if you set for example Mouse Button 4 to Move window and as an activator (Hotclikc) then you simply will need to press the Mouse button 4 in order to move a window.
 
 ## Keyboard
+is one of the most important part of the configuration and especially the **Hotkeys** bottom section lets you chose with which keys AltDrag will be activated. Default is left and right Alt, you can select the left and/or right WinKey or Ctrl. Ctrl is not recommended though because Ctrl+click is a very common shortcut in windows. 
+
+By default AltDrag will activate if you press any of the selected Hotkeys, however you can **Use a two keys combo to activate** and in this case you will need to have two of the keys to be pressed at the same time for AltDrag to activate. in this section you can also chose a key that when pressed will **Invert move and resize actions**. this can be used if you want to use a the same mouse button to move and resize a window by using a different key combo more details in the the [I got only one button](https://github.com/RamonUnch/AltDrag/wiki#i-only-got-one-mouse-button-how-can-i-move-and-resize-a-window)section.
 
 ![Keyboard Tab](https://github.com/RamonUnch/AltDrag/raw/main/HelpImages/KeyboardDiag.png)
+
+In the top **Keyboard** section you can select an **Action without click:** from the same list as the actions available for mouse buttons. this is useful especially for a touch-pad configuration, where you do not want to press a key and click at the same time. Of course it is more intrusive and not recommended for typical keyboard+Mouse config and also the key combo option is also recommended in this case.
+
+Finally you have two special options that enable keyboard only shortcuts.
+* ** Pause process on Alt+Shift+Pause (Alt+Pause to resume)**, that can come handy for some special cases but relies on undocumented API available only in Windows XP and later. **Use with caution**.
+* **Kill Process on Ctrl+Alt+F4**, that insta-kill the pointed program. be careful again with this option and only use on programs that can not be closed and that windows takes forever to terminate. Again **use with caution**
 
 ## Blacklists
 Sometime an AltDrag action interacts with a window you do not want.
