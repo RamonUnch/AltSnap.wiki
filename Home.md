@@ -200,16 +200,18 @@ To test toses metrics option, I advise to click on the **Test Window** button. i
 ![Advanced Tab](https://github.com/RamonUnch/AltDrag/raw/main/HelpImages/AdvancedDiag.png)
 
 ### Behavior
-* **Allow multiple instances of AltDrag**
-* **Automatically remaximize windows when changing monitor:**
-* **Restore AltDrag snapped windows with normal move:**
-* **Maximize windows snapped at top:**
-* **Invert shift behavior for double-click aero snapping:**
-* **Toggle maximized state with right-click while moving:**
-* **Restore window with single click like original AltDrag:**
-* **Enable on full screen windows:**
+* **Allow multiple instances of AltDrag:** By only one instance of AltDrag can be lunched by session. In some cases you may want to have more than one instance of AltDrag in order to have more keyboard/mouse combo. In general it is not recommended because the memory of snapped windows is not shared between the two AltDrag instances.
+* **Automatically remaximize windows when changing monitor:** With this option checked, the dragged window will maximize to the new monitor if it was maximized when the dragging action started. If you use this option you can still press shift or Ctrl before releasing the click to prevent auto-remaximization.
+* **Restore AltDrag snapped windows with normal move:** By default AltDrag does not interact alt all with the normal window movement, when you drag window from their title bar. If you check this option however, a window that is aero-snapped with AltDrag will be restored to its previous state even if dragged *normally* via its title bar. This is not the default behavior to minimize interaction with the system.
+* **Maximize windows snapped at top:** This option is enabled by default and concerns the aero-snapping behaviour when you push a window to the top of the monitor, it will be maximized (like with Windows 7+). If this option is disabled, the window will fill the top half fraction of the monitor instead. You can always use the Shift key to exchange the two behaviors.
+* **Invert shift behavior for double-click aero snapping:** By default when using the double-right-click, the window is aero-snapped to the corresponding monitor side/corner and if you press the shift modifier key the windows borders will be extended instead. With this option you can invert the behavior of Shift.
+* **Toggle maximized state with right-click while moving:** While moving a window you can press the **Resize** mouse button and the window maximized will be enabled/disabled. This is useful for multiple monitor setups in particular.
+* **Restore window with single click like original AltDrag:** Older versions Of AltDrag would restore a snapped or a maximized window with a simple Alt+click. With the newer AltDrag this "bug" was fixed and the window is restored only if a drag occurs. If you prefer the old behavior you can enable it here.
+* **Enable on full screen windows:** Older versions of AltDrag were completely disabled disabled on full screen windows However I found that it can be desirable to be able to move full screen window. Uncheck this option if you play many video games (that are full screen windows), and want AltDrag not to interact with them.
 
 ## Directly edit AltDrag.ini
+
+By middle-clicking on the tray icon, you will see the AltDrag.ini file open in your default text editor. All options can be modified here and even more than with the GUI. Be careful when editing this file to keep track of what you modified so that you can restore the old settings. You can always download the latest commented [AltDrag.ini](https://raw.githubusercontent.com/RamonUnch/AltDrag/main/AltDrag.ini) file.
 
 # Solve Common problems
 There are some known bugs that cannot be fixed by modifying AltDrag, as well as some bugs that I still have no no clues on how to fix. Here is a list of the most common problems encountered by my users and how to fix them.
