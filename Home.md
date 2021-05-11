@@ -195,9 +195,19 @@ To test toses metrics option, I advise to click on the **Test Window** button. i
 * **Snap Threshold (pixels):** lets you adjust the distance in pixels between the edges of two windows at which the moved windows will be snapped to the borders of the other or of the monitor. default value is 20 pixels.
 * **Aero Threshold (pixels):** lets you adjust the distance in pixels between the cursor and the side of the monitor below which the window will be Aero-snapped to fill a fraction of the monitor. Default is 5 pixels. You may want to increase this value if you use multiple monitors and want to snap windows between the two monitors without pressing Ctrl or Shift.
 * **Max snapping speed (pixels):** let you adjust the speed (in pixels moved every 32ms) beyond which a AltDrag will no longer try to perform any snapping. This is useful in a multiple monitor setup if you do not like to see windows sanp/unsnap on their way when moved between monitors. The default value is 65535 which disables the speed calculation alltogether. good values are in the 10-100 pixels/32ms range. Try with 64 then adjust by testing.
-* **Opacity when moving:** If you set this value between 1 and 254, the transparency of the window will be changed when you move or resize it. 255 
+* **Opacity when moving:** Set this value between 0 and 255, to adjust the transparency of the window when moved or resized it. Lower values are more transparent. Use 0 or 255 to disable the option. If you like to have translucent windows while moving 176 is a good starting value, then adjust with your taste.
 
 ![Advanced Tab](https://github.com/RamonUnch/AltDrag/raw/main/HelpImages/AdvancedDiag.png)
+
+### Behavior
+* **Allow multiple instances of AltDrag**
+* **Automatically remaximize windows when changing monitor:**
+* **Restore AltDrag snapped windows with normal move:**
+* **Maximize windows snapped at top:**
+* **Invert shift behavior for double-click aero snapping:**
+* **Toggle maximized state with right-click while moving:**
+* **Restore window with single click like original AltDrag:**
+* **Enable on full screen windows:**
 
 ## Directly edit AltDrag.ini
 
