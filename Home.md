@@ -123,7 +123,7 @@ By default AltDrag will activate if you press any of the selected Hotkeys, howev
 In the top **Keyboard** section you can select an **Action without click:** from the same list as the actions available for mouse buttons. this is useful especially for a touch-pad configuration, where you do not want to press a key and click at the same time. Of course it is more intrusive and not recommended for typical keyboard+Mouse config and also the key combo option is also recommended in this case.
 
 Finally you have two special options that enable keyboard only shortcuts.
-* ** Pause process on Alt+Shift+Pause (Alt+Pause to resume)**, that can come handy for some special cases but relies on undocumented API available only in Windows XP and later. **Use with caution**.
+* **Pause process on Alt+Shift+Pause (Alt+Pause to resume)**, that can come handy for some special cases but relies on undocumented API available only in Windows XP and later. **Use with caution**.
 * **Kill Process on Ctrl+Alt+F4**, that insta-kill the pointed program. be careful again with this option and only use on programs that can not be closed and that windows takes forever to terminate. Again **use with caution**
 
 ## Blacklists
@@ -183,6 +183,19 @@ Finally more blacklists can be found in the `AltDrag.ini` file:
 * Problems with Microsoft Windows Terminal: https://github.com/RamonUnch/AltDrag/issues/11
 
 ## Advanced
+
+The advanced tab is mostly reserved to very special settings but many of you will want to have a look in order to get the bet out of AltDrag.
+You have a **Metric** section at the top and a **Behavior** section at the bottom.
+
+### Metrics
+To test toses metrics option, I advise to click on the **Test Window** button. it will display a window with the 9 resizing regions drawn.
+
+* **Center fraction (%):** fraction of the Central region. default is 24%, in very old AltDrag versions it was 33%, You can set any value from 0 to 100. If you set 0, then there will be no central region and just 4 "corner" quadrants. If you set 100 you will have only the a central region. This can be combined with the Bottom-right center resize mode in order to resize in Bottom-right mode on all the window.
+* **Areo offset (%) Horizontal:** and **Vertical:** Both goes from 0-100% and adjust the position in fraction of the monitor at which the Aero-snapped windows will meet both horizontally and vertically (default is 50:50). For example if you set 66% for the horizontal offset then a window snapped to the left will occupy 66% of the monitor width and the 34% will be use for windows snapped to the right. same for top and bottom fraction using the Vertical option.
+* **Snap Threshold (pixels):** lets you adjust the distance in pixels between the edges of two windows at which the moved windows will be snapped to the borders of the other or of the monitor. default value is 20 pixels.
+* **Aero Threshold (pixels):** lets you adjust the distance in pixels between the cursor and the side of the monitor below which the window will be Aero-snapped to fill a fraction of the monitor. Default is 5 pixels. You may want to increase this value if you use multiple monitors and want to snap windows between the two monitors without pressing Ctrl or Shift.
+* **Max snapping speed (pixels):** let you adjust the speed (in pixels moved every 32ms) beyond which a AltDrag will no longer try to perform any snapping. This is useful in a multiple monitor setup if you do not like to see windows sanp/unsnap on their way when moved between monitors. The default value is 65535 which disables the speed calculation alltogether. good values are in the 10-100 pixels/32ms range. Try with 64 then adjust by testing.
+* **Opacity when moving:** If you set this value between 1 and 254, the transparency of the window will be changed when you move or resize it. 255 
 
 ![Advanced Tab](https://github.com/RamonUnch/AltDrag/raw/main/HelpImages/AdvancedDiag.png)
 
