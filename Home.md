@@ -53,7 +53,7 @@ Note that those tricks are mostly the same than for the Original AltDrag
 By default when lunching AltDrag, an icon will be displayed in the tray.
 1) Icon can be left-clicked to enable/disable AltDrag.
 2) Icon can be right-clicked to display a menu
-3) Icon can be middle-clicked to open the AltDrag.ini file (Advanced users only).
+3) Icon can be middle-clicked to open the [AltDrag.ini file](https://github.com/RamonUnch/AltDrag/wiki#directly-edit-altdragini) (Advanced users only).
 
 * In the tray menu, the topmost option is to **Enable/Disable** AltDrag.
 * You can also **hide the tray**. If you want the tray back, lunch AltDrag again.
@@ -124,7 +124,7 @@ In the top **Keyboard** section you can select an **Action without click:** from
 
 Finally you have two special options that enable keyboard only shortcuts.
 * **Pause process on Alt+Shift+Pause (Alt+Pause to resume)**, that can come handy for some special cases but relies on undocumented API available only in Windows XP and later. **Use with caution**.
-* **Kill Process on Ctrl+Alt+F4**, that insta-kill the pointed program. be careful again with this option and only use on programs that can not be closed and that windows takes forever to terminate. Again **use with caution**
+* **Kill Process on Ctrl+Alt+F4**, that insta-kill the pointed program. Be careful with this option and only use it on programs that can not be closed or that take forever to terminate. Again **use with caution**
 
 ## Blacklists
 Sometime an AltDrag action interacts with a window you do not want.
@@ -188,7 +188,7 @@ The advanced tab is mostly reserved to very special settings but many of you wil
 You have a **Metric** section at the top and a **Behavior** section at the bottom.
 
 ### Metrics
-To test toses metrics option, I advise to click on the **Test Window** button. it will display a window with the 9 resizing regions drawn.
+To test metrics options, I advise to click on the **Test Window** button. it will display a window with the 9 resizing regions drawn.
 
 * **Center fraction (%):** fraction of the Central region. default is 24%, in very old AltDrag versions it was 33%, You can set any value from 0 to 100. If you set 0, then there will be no central region and just 4 "corner" quadrants. If you set 100 you will have only the a central region. This can be combined with the Bottom-right center resize mode in order to resize in Bottom-right mode on all the window.
 * **Areo offset (%) Horizontal:** and **Vertical:** Both goes from 0-100% and adjust the position in fraction of the monitor at which the Aero-snapped windows will meet both horizontally and vertically (default is 50:50). For example if you set 66% for the horizontal offset then a window snapped to the left will occupy 66% of the monitor width and the 34% will be use for windows snapped to the right. same for top and bottom fraction using the Vertical option.
@@ -212,6 +212,64 @@ To test toses metrics option, I advise to click on the **Test Window** button. i
 ## Directly edit AltDrag.ini
 
 By middle-clicking on the tray icon, you will see the AltDrag.ini file open in your default text editor. All options can be modified here and even more than with the GUI. Be careful when editing this file to keep track of what you modified so that you can restore the old settings. You can always download the latest commented [AltDrag.ini](https://raw.githubusercontent.com/RamonUnch/AltDrag/main/AltDrag.ini) file.
+
+### Important settings in AltDrag.ini
+Several important settings can be edited only via the ini file to avoid accidental modification.
+```
+in the [input] section:
+Killkeys=09 4C 2E
+; Keys that will disable Alt when pressed down!
+; Space separated hexadecimal values.
+; Default is TAB: 09 (for DisplayFusion's Alt+Tab).
+; L: 4C for Win+L
+; 2E for the DEL key (for Ctrl+Alt+DEL)
+```
+Those kill keys are useful for a Alt+KEY that will focus an elevated window.
+This avoids the "Alt gets stuck" problem. Note that you can always pres ESC to reset AltDrag's state.
+
+As stated in the Blacklist section you have also the following extra blacklists in the ini file:
+```
+In the [Blacklist] section
+
+Snaplist=*|BaseWindow_RootWnd,*|SkinWnd,*|ChatSkinWnd,*|SpotifyMainWindow,*|USurface_33202,Winamp Playlist Editor|Winamp PE,*|M4W_MainWindow
+; List of Windows on that should be snapped to, even though they have no caption.
+
+MMBLower=*|CASCADIA_HOSTING_WINDOW_CLASS
+; List of windows that should NOT be lowered by middle click on the title bar.
+
+SSizeMove=*|iTunes
+; List of windows to which the WM_ENTERSIZEMOVE / WM_EXITSIZEMOVE messages will NOT
+; be sent. Keep the default value unless you know what you are doing.
+```
+Be careful when editing those blacklists to respect the syntax, and to test that the intended effect is obtained.
+
+You can also modify the duration that is used for the Max snapping speed:
+```
+In the [Advanced] section
+
+AeroSpeedTau=32
+; AeroSpeedTau to specifies Tau time in miliseconds (default 32).
+; Ahat is used for the max snapping speed calculus.
+```
+
+Finally you have the Performances section
+```
+in the [Performance] section
+
+RefreshRate=7
+; Minimum delay in milliseconds between two refresh of the window.
+; I advise a value slightly lower than your refresh rate ie:
+; 60Hz monitor => RefreshRate=16
+; Max value is 255 (4 Hz), sane values are below 100 (10 Hz).
+; Use 0 if you want the most reactivity.
+
+MoveRate=2
+ResizeRate=4
+; The number of pixels to wait before actually moving the window.
+; Use 1 for instant updates. You will have better perf with higher values
+; but you will loose precision in moving/resizing. Sane values are below 10.
+; Recommended is 1 to 5
+```
 
 # Solve Common problems
 There are some known bugs that cannot be fixed by modifying AltDrag, as well as some bugs that I still have no no clues on how to fix. Here is a list of the most common problems encountered by my users and how to fix them.
