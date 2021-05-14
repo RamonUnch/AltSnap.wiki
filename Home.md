@@ -243,6 +243,31 @@ SSizeMove=*|iTunes
 ```
 Be careful when editing those blacklists to respect the syntax, and to test that the intended effect is obtained.
 
+If you do not like to see the cursor changing when you move/resize a window, you can play with the following value:
+
+```
+In the [Advanced] section
+
+UseCursor=1
+; Use 0 to disable any cursor handling.
+; Use 1 to have all cursors set (default)
+; Use 2 in order to disable the Hand cursor when moving
+; Use 3 to always use the normal cursor, even when resizing.
+```
+
+If you want to customize the Transparency option, use the following variables:
+```
+In the [Advanced] section
+
+MinAlpha=8
+; Minimum alpha for the transparency action, from 1-255 (default 8).
+AlphaDelta=64
+AlphaDeltaShift=8
+; Alpha step for the transparency action, from -128 to +127 (default 64).
+; The other value is applied when Shift is pressed (default 8).
+```
+Use negative values for the _AlphaDelta*_ in order to invert the wheel behavior.
+
 You can also modify the duration that is used for the Max snapping speed:
 ```
 In the [Advanced] section
