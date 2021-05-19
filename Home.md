@@ -216,7 +216,7 @@ By middle-clicking on the tray icon, you will see the AltDrag.ini file open in y
 ### Important settings in AltDrag.ini
 Several important settings can be edited only via the ini file to avoid accidental modification.
 ```
-in the [input] section:
+In the [input] section:
 Killkeys=09 4C 2E
 ; Keys that will disable Alt when pressed down!
 ; Space separated hexadecimal values.
@@ -226,6 +226,14 @@ Killkeys=09 4C 2E
 ```
 Those kill keys are useful for a Alt+KEY that will focus an elevated window.
 This avoids the "Alt gets stuck" problem. Note that you can always pres ESC to reset AltDrag's state.
+
+An other hidden setting in this section to Lower windows with Alt+MMB on the title bar.
+```
+In the [Input] section:
+LowerWithMMB=0
+; Lower windows by middle clicking on the title bar, without pressing Alt.
+; Set to 1 to lower without Alt, 2 to lower with Alt+MMB 3, for both.
+```
 
 As stated in the Blacklist section you have also the following extra blacklists in the ini file:
 ```
