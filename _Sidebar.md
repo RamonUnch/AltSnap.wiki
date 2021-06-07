@@ -4,7 +4,7 @@
 ### [General](https://github.com/RamonUnch/AltDrag/wiki#general)
 ### [Mouse](https://github.com/RamonUnch/AltDrag/wiki#mouse)
 ### [Keyboard](https://github.com/RamonUnch/AltDrag/wiki#keyboard)
-### [Blacklist](https://github.com/RamonUnch/AltDrag/wiki#blacklist)
+### [Blacklists](https://github.com/RamonUnch/AltDrag/wiki#blacklists)
 ### [Advanced](https://github.com/RamonUnch/AltDrag/wiki#advanced)
 ### [Directly edit .ini file](https://github.com/RamonUnch/AltDrag/wiki#directly-edit-altdragini)
 ## [Solve common problems](https://github.com/RamonUnch/AltDrag/wiki#solve-common-problems)
