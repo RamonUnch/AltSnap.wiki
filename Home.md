@@ -234,6 +234,26 @@ LowerWithMMB=0
 ; Lower windows by middle clicking on the title bar, without pressing Alt.
 ; Set to 1 to lower without Alt, 2 to lower with Alt+MMB 3, for both.
 ```
+When you use the Scroll inactive windows option (available for Win 8.x and below) then you can transform your scroll into an horizontal scroll using the Shift key. This key can be changed. You can set an empty value to disable the horizontal scroll modification all together.
+```
+In the [Input] section:
+
+HScrollKey=10
+; Key used to transform a vertical scroll in Horizontal scroll
+; Applies only when the InactiveScroll option is used
+; Default value is 10 ie VK_SHIFT.
+```
+
+If you want to suspend/resume altdrag based on the scroll lock state, then you can do so via the Keyboard tab of the config. 
+However by default AltDrag wibb be enabled when scroll lock is ON and disabled when OFF. If you want to invert the behaviour, just set manually the folowing option to 3.
+
+```
+In the [Input] section:
+
+ScrollLockState=0
+; If set to 1, enables AltDrag only if Scroll lock is on.
+; Set to 3 if you want AltDrag to be disabled when scroll lock is ON
+```
 
 As stated in the Blacklist section you have also the following extra blacklists in the ini file:
 ```
