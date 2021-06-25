@@ -257,10 +257,11 @@ If you do not like to see the cursor changing when you move/resize a window, you
 In the [Advanced] section
 
 UseCursor=1
-; Use 0 to disable any cursor handling.
+; Use 0 to disable any cursor handeling (not recomended).
 ; Use 1 to have all cursors set (default)
 ; Use 2 in order to disable the Hand cursor when moving
 ; Use 3 to always use the normal cursor, even when resizing.
+; Use 4 to use the ResizeAll cursor for movement instead of the Hand.
 ```
 
 If you want to customize the Transparency option, use the following variables:
