@@ -66,6 +66,8 @@ By default when lunching AltDrag, an icon will be displayed in the tray.
 * If you want windows to be automatically focused when you drag them (like when you drag them via the title bar), 
 then you probably want to check the first option Focus Windows when dragging, this way you will not need to press Ctrl.
 * If you do not want windows to automatically *snap* to fill a fraction of the monitor when you drag it towards the edges, then disable the **Mimic Aero Snap** option. The threshold from the monitor edge at which snapping occurs can be changed in the [Advanced](https://github.com/RamonUnch/AltDrag/wiki#advanced) tab
+* The **Smart Aero Snap dimentions** option will set the dimension of the snapped window to the other resized snapped windows. This also implies that a snapped then resized window will still be restored to its pre-snapped size when restored.
+* The **Resize other snapped windows with Shift** option will resize all windows that are stuck to the current window to stay stuck when you press the Shift key.
 * For Windows 8 and below only you can check the **Scroll inactive windows** option. It is useless on Windows 10 because it is built in by default in the OS.
 * You can enable/disabl the support of Multiple Document Interfaces (MDI) using the **MDI support** option see [Issue #47](https://github.com/RamonUnch/AltDrag/issues/47#issuecomment-811687029) for more details.
 * If you do not use desktop composition under Windows Vista/7 or below, then for improved performances you can uncheck the **Drag full windows** option. In this case only a hollow square will be displayed when moving a window.
