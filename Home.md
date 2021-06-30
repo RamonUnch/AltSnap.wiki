@@ -12,6 +12,14 @@ choco uninstall altdrag
 ```
 If you want to install/upgrade or uninstall altdrag.
 
+Also, you can use [winget](https://docs.microsoft.com/en-us/windows/package-manager/winget/) (package maintained by [**crramirez**](https://github.com/crramirez)):
+``` 
+winget install altdrag
+winget upgrade altdrag
+winget uninstall altdrag
+```
+If you want to install/upgrade or uninstall altdrag.
+
 # General AltDrag usage
 # Tricks you should know
 Note that those tricks are mostly the same than for the Original AltDrag
