@@ -8,4 +8,4 @@
 ### [Advanced](https://github.com/RamonUnch/AltDrag/wiki#advanced)
 ### [Directly edit .ini file](https://github.com/RamonUnch/AltDrag/wiki#directly-edit-altdragini)
 ## [Solve common problems](https://github.com/RamonUnch/AltDrag/wiki#solve-common-problems)
-## [Setup autostart](https://github.com/RamonUnch/AltDrag/wiki#setup-autostart)
+## [Setup autostart](https://github.com/RamonUnch/AltDrag/wiki#setup-auto-start)
