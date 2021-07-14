@@ -72,7 +72,7 @@ By default when lunching AltDrag, an icon will be displayed in the tray.
 ## General
 * The first thing you may want to modify in this section is the **Language**. If you think that a translation needs improvement or if you want to make a new translation have a look at [Issue #32](https://github.com/RamonUnch/AltDrag/issues/35).
 * If you want windows to be automatically focused when you drag them (like when you drag them via the title bar), 
-then you probably want to check the first option Focus Windows when dragging, this way you will not need to press Ctrl.
+then you probably want to check the first option **Focus Windows when dragging**, this way you will not need to press Ctrl.
 * If you do not want windows to automatically *snap* to fill a fraction of the monitor when you drag it towards the edges, then disable the **Mimic Aero Snap** option. The threshold from the monitor edge at which snapping occurs can be changed in the [Advanced](https://github.com/RamonUnch/AltDrag/wiki#advanced) tab
 * The **Smart Aero Snap dimensions** option will set the dimension of the snapped window to the other resized snapped windows. This also implies that a snapped then resized window will still be restored to its pre-snapped size when restored.
 * The **Resize other snapped windows with Shift** option will resize all windows that are stuck to the current window to stay stuck when you press the Shift key.
@@ -124,7 +124,7 @@ You then got a couple more options. You can check the
 This version of AltDrag allows to be activated with a mouse button. You can check the buttons you want to use, however be careful as the button will be reserved by AltDrag if it is checked. This is why I recommend using only extended buttons. Another notable feature is that if the button is also setup for an action, the action will then automatically performed upon its press. so if you set for example Mouse Button 4 to Move window and as an activator (Hotclick) then you simply will need to press the Mouse button 4 in order to move a window.
 
 ## Keyboard
-is one of the most important part of the configuration and especially the **Hotkeys** bottom section lets you chose with which keys AltDrag will be activated. Default is left and right Alt, you can select the left and/or right WinKey or Ctrl. Ctrl is not recommended though because Ctrl+click is a very common shortcut in windows. 
+is one of the most important parts of the configuration and especially the **Hotkeys** bottom section, which lets you choose with which keys AltDrag will be activated. Default is left and right Alt, but you can also select the left and/or right WinKey or Ctrl. Ctrl is not recommended though because Ctrl+click is a very common shortcut in windows. 
 
 By default AltDrag will activate if you press any of the selected Hotkeys, however you can **Use a two keys combo to activate** and in this case you will need to have two of the keys to be pressed at the same time for AltDrag to activate. in this section you can also chose a key that when pressed will **Invert move and resize actions**. this can be used if you want to use a the same mouse button to move and resize a window by using a different key combo more details in the the [I got only one button](https://github.com/RamonUnch/AltDrag/wiki#i-only-got-one-mouse-button-how-can-i-move-and-resize-a-window)section.
 
@@ -137,12 +137,7 @@ Finally you have two special options that enable keyboard only shortcuts.
 * **Kill Process on Ctrl+Alt+F4**, that insta-kill the pointed program. Be careful with this option and only use it on programs that can not be closed or that take forever to terminate. Again **use with caution**
 
 ## Blacklists
-Sometime an AltDrag action interacts with a window you do not want.
-For example if you use Alt+Click on a specific window and you do not want
-AltDrag to move the window you can add the window name to the windows
-blacklist. more details below:
-All the list are coma separated and take no spaces before the coma.
-A space can be present in the item itself or before the item.
+Sometimes AltDrag action interacts with a window in an unintended manner.  For example, if you use Alt+Click on a specific window and you do not want AltDrag to move the window you can add the window name to the windows blacklist.  All the list are comma separated and take no spaces before the comma.  A space can be present in the item itself or before the item.
 
 ![Blacklist Tab](https://raw.githubusercontent.com/RamonUnch/AltDrag/main/HelpImages/BlacklistDiag.png)
 
@@ -160,22 +155,12 @@ A space can be present in the item itself or before the item.
   the PowerPoint window and all the Microsoft Management application such as
   the services.msc windows or the device drivers window.
 - **Process not to be paused or killed:** Only applies for the Pause and kill
-  action when enabled on Alt+Shift+Pause of Ctrl+Alt+F4,
-  this are program names.
+  action when enabled on Alt+Shift+Pause or Ctrl+Alt+F4.  These are the program names.
 
-Program names are pretty straightforward to find. However a finer control can
-be done using the window's `title|class` information; they can be found for a
-specific window using the small target in the identify window section of the
-Blacklist tab. You can include all the possible names by using the `*|class`
-format. This is useful for most programs that have a non-constant title, for
-example notepads title is actually the name of the file you are currently
-editing.
-The other way around can be used and you can specify `title|*` which means that
-all the windows that have this title regardless of their `class` name will be
-blacklisted. This is a much less common usage.
+Program names are pretty straightforward to find. However a finer control can be done using the window's `title|class` information; they can be found for a specific window using the small target in the identify window section of the Blacklist tab. You can include all the possible names by using the `*|class` format. This is useful for most programs that have a non-constant title, for example Notepad.exe's title is actually the name of the file you are currently editing.
+The other way around can be used and you can specify `title|*` which means that all the windows that have this title regardless of their `class` name will be blacklisted. This is a much less common usage.
 
-The title can also be empty for example: `|Shell_TrayWnd` corresponds to the
-Windows task bar and has an empty title.
+The title can also be empty for example: `|Shell_TrayWnd` corresponds to the Windows task bar and has an empty title.
 
 Finally more blacklists can be found in the `AltDrag.ini` file:
 - **Snaplist:** List of windows with the `name|class` format to which other windows
@@ -194,7 +179,7 @@ Finally more blacklists can be found in the `AltDrag.ini` file:
 
 ## Advanced
 
-The advanced tab is mostly reserved to very special settings but many of you will want to have a look in order to get the bet out of AltDrag.
+The advanced tab is mostly reserved to very special settings but many of you will want to have a look in order to get the best out of AltDrag.
 You have a **Metric** section at the top and a **Behavior** section at the bottom.
 
 ### Metrics
@@ -210,18 +195,18 @@ To test metrics options, I advise to click on the **Test Window** button. it wil
 ![Advanced Tab](https://github.com/RamonUnch/AltDrag/raw/main/HelpImages/AdvancedDiag.png)
 
 ### Behavior
-* **Allow multiple instances of AltDrag:** By only one instance of AltDrag can be lunched by session. In some cases you may want to have more than one instance of AltDrag in order to have more keyboard/mouse combo. In general it is not recommended because the memory of snapped windows is not shared between the two AltDrag instances.
-* **Automatically re-maximize windows when changing monitor:** With this option checked, the dragged window will maximize to the new monitor if it was maximized when the dragging action started. If you use this option you can still press shift or Ctrl before releasing the click to prevent auto-re-maximization.
-* **Restore AltDrag snapped windows with normal move:** By default AltDrag does not interact alt all with the normal window movement, when you drag window from their title bar. If you check this option however, a window that is aero-snapped with AltDrag will be restored to its previous state even if dragged *normally* via its title bar. This is not the default behavior to minimize interaction with the system.
+* **Allow multiple instances of AltDrag:** By default, only one instance of AltDrag can be launched in a session. In some cases you may want to have more than one instance of AltDrag in order to have more keyboard/mouse combo. In general it is not recommended because the memory of snapped windows is not shared between the two AltDrag instances.
+* **Automatically re-maximize windows when changing monitor:** With this option checked, the dragged window will maximize to the new monitor if it was maximized when the dragging action started. If you use this option you can still press Shift or Ctrl before releasing the click to prevent auto-re-maximization.
+* **Restore AltDrag snapped windows with normal move:** By default AltDrag does not interact at all with the normal window movement, when you drag window from their title bar. If you check this option however, a window that is aero-snapped with AltDrag will be restored to its previous state even if dragged *normally* via its title bar. This is not the default behavior to minimize interaction with the system.
 * **Maximize windows snapped at top:** This option is enabled by default and concerns the aero-snapping behavior when you push a window to the top of the monitor, it will be maximized (like with Windows 7+). If this option is disabled, the window will fill the top half fraction of the monitor instead. You can always use the Shift key to exchange the two behaviors.
-* **Invert shift behavior for double-click aero snapping:** By default when using the double-right-click, the window is aero-snapped to the corresponding monitor side/corner and if you press the shift modifier key the windows borders will be extended instead. With this option you can invert the behavior of Shift.
+* **Invert shift behavior for double-click aero snapping:** By default when using the double-right-click, the window is aero-snapped to the corresponding monitor side/corner and if you press the Shift key, the windows borders will be extended instead. With this option you can invert the behavior of Shift.
 * **Toggle maximized state with right-click while moving:** While moving a window you can press the **Resize** mouse button and the window maximized will be enabled/disabled. This is useful for multiple monitor setups in particular.
 * **Restore window with single click like original AltDrag:** Older versions Of AltDrag would restore a snapped or a maximized window with a simple Alt+click. With the newer AltDrag this "bug" was fixed and the window is restored only if a drag occurs. If you prefer the old behavior you can enable it here.
-* **Enable on full screen windows:** Older versions of AltDrag were completely disabled disabled on full screen windows However I found that it can be desirable to be able to move full screen window. Uncheck this option if you play many video games (that are full screen windows), and want AltDrag not to interact with them.
+* **Enable on full screen windows:** Older versions of AltDrag were completely disabled on full screen windows. However I found that it can be desirable to be able to move a full-screen window. Uncheck this option if you play many video games (that are full screen windows), and want AltDrag to not interact with them.
 
 ## Directly edit AltDrag.ini
 
-By middle-clicking on the tray icon, you will see the AltDrag.ini file open in your default text editor. All options can be modified here and even more than with the GUI. Be careful when editing this file to keep track of what you modified so that you can restore the old settings. You can always download the latest commented [AltDrag.ini](https://raw.githubusercontent.com/RamonUnch/AltDrag/main/AltDrag.ini) file.
+By middle-clicking on the tray icon, you will see the AltDrag.ini file open in your default text editor. All options can be modified here and even more than with the GUI. Be careful when editing this file to keep track of what you modified so that you can restore the old settings. You can always download the latest commented [AltDrag.ini](https://raw.githubusercontent.com/RamonUnch/AltDrag/main/AltDrag.ini) file.  It is recommended to comment out changes rather than deleting them, in case you need to refer to them in the future.
 
 ### Important settings in AltDrag.ini
 Several important settings can be edited only via the ini file to avoid accidental modification.
@@ -237,7 +222,7 @@ Killkeys=09 4C 2E
 Those kill keys are useful for a Alt+KEY that will focus an elevated window.
 This avoids the "Alt gets stuck" problem. Note that you can always pres ESC to reset AltDrag's state.
 
-An other hidden setting in this section to Lower windows with Alt+MMB on the title bar.
+Another hidden setting in this section to lower windows with Alt+MMB on the title bar.
 ```
 In the [Input] section:
 LowerWithMMB=0
@@ -254,8 +239,8 @@ HScrollKey=10
 ; Default value is 10 ie VK_SHIFT.
 ```
 
-If you want to suspend/resume altdrag based on the scroll lock state, then you can do so via the Keyboard tab of the config. 
-However by default AltDrag wibb be enabled when scroll lock is ON and disabled when OFF. If you want to invert the behaviour, just set manually the folowing option to 3.
+If you want to suspend/resume AltDrag based on the scroll lock state, then you can do so via the Keyboard tab of the config. 
+However by default AltDrag will be enabled when scroll lock is ON and disabled when OFF. If you want to invert the behaviour, just set manually the following option to 3.
 
 ```
 In the [Input] section:
@@ -350,7 +335,7 @@ If you want to be able to move the elevated windows with AltDrag you need to run
 This is probably for the same reason as above. By default AltDrag will install in your `%AppData%` directory, but many of you will prefer to install it in the `Program Files (x86)` directory. In this later case you need AltDrag to be run Elevated if you want to edit the config, because it is for now saved as AltDrag.ini in the AltDrag directory.
 
 ### Scrolling fast makes the computer beep!
-This may occur like with the original AltDrag, only with Windows 8 and below when you enabled the **Scroll inactive windows** option. I do not know a good way to fix the problem. however the beep sound can be removed using the following reg teak:
+This may occur like with the original AltDrag, only with Windows 8 and below when you enabled the **Scroll inactive windows** option. I do not know a good way to fix the problem. However, the beep sound can be removed using the following reg teak:
 
 ```
 ; Disables the system beep sound
@@ -362,7 +347,7 @@ REGEDIT4
 "Beep"="No"
 ```
 
-You can also use this command in the command prompt (not admin):
+You can also use this command in the command prompt (does not need to be admin-elevated):
 ```
 REG add "HKCU\Control Panel\Sound" /v Beep /t REG_SZ /d No /f
 ```
@@ -373,7 +358,7 @@ This is very annoying for all the options you did not learn by heart using older
 If you want to be able to see the accelerator keys underlined in the action menu, the only way id to enable the global setting to see all accelerators underlined. You can use this reg:
 ```
 ; Enables the underline display of accelerators/shortcut keys.
-; Copy paste this text in notepad, 
+; Copy/paste this text into notepad, 
 ; then save the file with the .reg extension and double-click it.
 Windows Registry Editor Version 5.00
 
