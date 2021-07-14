@@ -74,25 +74,25 @@ By default when lunching AltDrag, an icon will be displayed in the tray.
 * If you want windows to be automatically focused when you drag them (like when you drag them via the title bar), 
 then you probably want to check the first option Focus Windows when dragging, this way you will not need to press Ctrl.
 * If you do not want windows to automatically *snap* to fill a fraction of the monitor when you drag it towards the edges, then disable the **Mimic Aero Snap** option. The threshold from the monitor edge at which snapping occurs can be changed in the [Advanced](https://github.com/RamonUnch/AltDrag/wiki#advanced) tab
-* The **Smart Aero Snap dimentions** option will set the dimension of the snapped window to the other resized snapped windows. This also implies that a snapped then resized window will still be restored to its pre-snapped size when restored.
+* The **Smart Aero Snap dimensions** option will set the dimension of the snapped window to the other resized snapped windows. This also implies that a snapped then resized window will still be restored to its pre-snapped size when restored.
 * The **Resize other snapped windows with Shift** option will resize all windows that are stuck to the current window to stay stuck when you press the Shift key.
 * For Windows 8 and below only you can check the **Scroll inactive windows** option. It is useless on Windows 10 because it is built in by default in the OS.
-* You can enable/disabl the support of Multiple Document Interfaces (MDI) using the **MDI support** option see [Issue #47](https://github.com/RamonUnch/AltDrag/issues/47#issuecomment-811687029) for more details.
+* You can enable/disable the support of Multiple Document Interfaces (MDI) using the **MDI support** option see [Issue #47](https://github.com/RamonUnch/AltDrag/issues/47#issuecomment-811687029) for more details.
 * If you do not use desktop composition under Windows Vista/7 or below, then for improved performances you can uncheck the **Drag full windows** option. In this case only a hollow square will be displayed when moving a window.
 * By default AltDrag does **resize all the windows**. If you want AltDrag to resize only windows that are designed to, you can uncheck this option. 
-* the **Snap windows edges** drop-list option serves to select how windows borders will snap to *screen borders* and possibly *outside of windows* or finally even *inside windows*. The option can be disabled and all edge-to-edge snapping can be enabled by holding Shift for the movement. The threshold in pixels for which snapping should occur can be set in the [Advanced](https://github.com/RamonUnch/AltDrag/wiki#advanced) tab.
+* The **Snap windows edges** drop-list option serves to select how windows borders will snap to *screen borders* and possibly *outside of windows* or finally even *inside windows*. The option can be disabled and all edge-to-edge snapping can be enabled by holding Shift for the movement. The threshold in pixels for which snapping should occur can be set in the [Advanced](https://github.com/RamonUnch/AltDrag/wiki#advanced) tab.
 * By default when you resize a window from the central region, the windows resizes in **all directions**. This can be changed to the **bottom-right** mode or into a **Move window**.
 
 ![General Tab](https://github.com/RamonUnch/AltDrag/raw/main/HelpImages/GeneralDiag.png)
 
-* You can finally ask AltDrag to automatically start at logon. Checking the option will add AltDrag to `HKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\Run`, If you want you can check Hide tray and.or Elevate to administrator privilege. In this case you will be prompted by the *User Account Control* (UAC) if you have not disable it. See [**Setup autostart**](https://github.com/RamonUnch/AltDrag/wiki#setup-autostart) section fore more options.
+* You can finally ask AltDrag to automatically start at logon. Checking the option will add AltDrag to `HKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\Run`, If you want you can check Hide tray and/or Elevate to administrator privilege. In this case you will be prompted by the *User Account Control* (UAC) if you have not disabled it. See [**Setup autostart**](https://github.com/RamonUnch/AltDrag/wiki#setup-autostart) section fore more options.
 
 ## Mouse
 ### Mouse actions
 As seen below you can select the action for each mouse button in a drop list. Only 5 buttons are supported because of a limitation of the Window API. For each button an action can be chosen among the following list:
 
 * **Move Window:** default for the left click. If you double-click it will Maximize/restore the pointed window, If you add shift while double-clicking, it will roll/unroll the window, and if you add Ctrl, it will minimize the window.
-* **Resize Window:** default for the right click. If you double-click it will Aero-Snap the windows on the current monitor depending on where you double-clicked on the window. If you add Shift for the double-click it will extend the double-clikced side/border to the nearest monitor side. If you double-click in the center fraction with Ctrl modifier it will maximize/restore the window.
+* **Resize Window:** default for the right click. If you double-click it will Aero-Snap the windows on the current monitor depending on where you double-clicked on the window. If you add Shift for the double-click it will extend the double-clicked side/border to the nearest monitor side. If you double-click in the center fraction with Ctrl modifier it will maximize/restore the window.
 * **Close Window:** behaves like clicking on the close button of the window, if you add
 * **Kill Program:** directly kills the program, use with caution!!!
 * **Minimize window:** behaves like clicking on the minimize button in the window.
@@ -121,7 +121,7 @@ You then got a couple more options. You can check the
 * **Roll/Unroll windows with Alt+Scroll on title bars**. behaves like the corresponding scroll action, scroll up will roll and scroll down will unroll.
 
 ### Activate with click
-This version of AltDrag allows to be activated with a mouse button. You can check the buttons you want to use, however be careful as the button will be reserved by AltDrag if it is checked. This is why I recommend using only extended buttons. Another notable feature is that if the button is also setup for an action, the action will then automatically performed upon its press. so if you set for example Mouse Button 4 to Move window and as an activator (Hotclikc) then you simply will need to press the Mouse button 4 in order to move a window.
+This version of AltDrag allows to be activated with a mouse button. You can check the buttons you want to use, however be careful as the button will be reserved by AltDrag if it is checked. This is why I recommend using only extended buttons. Another notable feature is that if the button is also setup for an action, the action will then automatically performed upon its press. so if you set for example Mouse Button 4 to Move window and as an activator (Hotclick) then you simply will need to press the Mouse button 4 in order to move a window.
 
 ## Keyboard
 is one of the most important part of the configuration and especially the **Hotkeys** bottom section lets you chose with which keys AltDrag will be activated. Default is left and right Alt, you can select the left and/or right WinKey or Ctrl. Ctrl is not recommended though because Ctrl+click is a very common shortcut in windows. 
@@ -204,16 +204,16 @@ To test metrics options, I advise to click on the **Test Window** button. it wil
 * **Areo offset (%) Horizontal:** and **Vertical:** Both goes from 0-100% and adjust the position in fraction of the monitor at which the Aero-snapped windows will meet both horizontally and vertically (default is 50:50). For example if you set 66% for the horizontal offset then a window snapped to the left will occupy 66% of the monitor width and the 34% will be use for windows snapped to the right. same for top and bottom fraction using the Vertical option.
 * **Snap Threshold (pixels):** lets you adjust the distance in pixels between the edges of two windows at which the moved windows will be snapped to the borders of the other or of the monitor. default value is 20 pixels.
 * **Aero Threshold (pixels):** lets you adjust the distance in pixels between the cursor and the side of the monitor below which the window will be Aero-snapped to fill a fraction of the monitor. Default is 5 pixels. You may want to increase this value if you use multiple monitors and want to snap windows between the two monitors without pressing Ctrl or Shift.
-* **Max snapping speed (pixels):** let you adjust the speed (in pixels moved every 32ms) beyond which a AltDrag will no longer try to perform any snapping. This is useful in a multiple monitor setup if you do not like to see windows sanp/unsnap on their way when moved between monitors. The default value is 65535 which disables the speed calculation alltogether. good values are in the 10-100 pixels/32ms range. Try with 64 then adjust by testing.
+* **Max snapping speed (pixels):** let you adjust the speed (in pixels moved every 32ms) beyond which a AltDrag will no longer try to perform any snapping. This is useful in a multiple monitor setup if you do not like to see windows snap/unsnap on their way when moved between monitors. The default value is 65535 which disables the speed calculation all-together. good values are in the 10-100 pixels/32ms range. Try with 64 then adjust by testing.
 * **Opacity when moving:** Set this value between 0 and 255, to adjust the transparency of the window when moved or resized it. Lower values are more transparent. Use 0 or 255 to disable the option. If you like to have translucent windows while moving 176 is a good starting value, then adjust with your taste.
 
 ![Advanced Tab](https://github.com/RamonUnch/AltDrag/raw/main/HelpImages/AdvancedDiag.png)
 
 ### Behavior
 * **Allow multiple instances of AltDrag:** By only one instance of AltDrag can be lunched by session. In some cases you may want to have more than one instance of AltDrag in order to have more keyboard/mouse combo. In general it is not recommended because the memory of snapped windows is not shared between the two AltDrag instances.
-* **Automatically remaximize windows when changing monitor:** With this option checked, the dragged window will maximize to the new monitor if it was maximized when the dragging action started. If you use this option you can still press shift or Ctrl before releasing the click to prevent auto-remaximization.
+* **Automatically re-maximize windows when changing monitor:** With this option checked, the dragged window will maximize to the new monitor if it was maximized when the dragging action started. If you use this option you can still press shift or Ctrl before releasing the click to prevent auto-re-maximization.
 * **Restore AltDrag snapped windows with normal move:** By default AltDrag does not interact alt all with the normal window movement, when you drag window from their title bar. If you check this option however, a window that is aero-snapped with AltDrag will be restored to its previous state even if dragged *normally* via its title bar. This is not the default behavior to minimize interaction with the system.
-* **Maximize windows snapped at top:** This option is enabled by default and concerns the aero-snapping behaviour when you push a window to the top of the monitor, it will be maximized (like with Windows 7+). If this option is disabled, the window will fill the top half fraction of the monitor instead. You can always use the Shift key to exchange the two behaviors.
+* **Maximize windows snapped at top:** This option is enabled by default and concerns the aero-snapping behavior when you push a window to the top of the monitor, it will be maximized (like with Windows 7+). If this option is disabled, the window will fill the top half fraction of the monitor instead. You can always use the Shift key to exchange the two behaviors.
 * **Invert shift behavior for double-click aero snapping:** By default when using the double-right-click, the window is aero-snapped to the corresponding monitor side/corner and if you press the shift modifier key the windows borders will be extended instead. With this option you can invert the behavior of Shift.
 * **Toggle maximized state with right-click while moving:** While moving a window you can press the **Resize** mouse button and the window maximized will be enabled/disabled. This is useful for multiple monitor setups in particular.
 * **Restore window with single click like original AltDrag:** Older versions Of AltDrag would restore a snapped or a maximized window with a simple Alt+click. With the newer AltDrag this "bug" was fixed and the window is restored only if a drag occurs. If you prefer the old behavior you can enable it here.
@@ -287,7 +287,7 @@ If you do not like to see the cursor changing when you move/resize a window, you
 In the [Advanced] section
 
 UseCursor=1
-; Use 0 to disable any cursor handeling (not recomended).
+; Use 0 to disable any cursor handling (not recommended).
 ; Use 1 to have all cursors set (default)
 ; Use 2 in order to disable the Hand cursor when moving
 ; Use 3 to always use the normal cursor, even when resizing.
@@ -312,7 +312,7 @@ You can also modify the duration that is used for the Max snapping speed:
 In the [Advanced] section
 
 AeroSpeedTau=32
-; AeroSpeedTau to specifies Tau time in miliseconds (default 32).
+; AeroSpeedTau to specifies Tau time in milliseconds (default 32).
 ; Ahat is used for the max snapping speed calculus.
 ```
 
@@ -330,7 +330,7 @@ RefreshRate=7
 MoveRate=2
 ResizeRate=4
 ; The number of pixels to wait before actually moving the window.
-; Use 1 for instant updates. You will have better perf with higher values
+; Use 1 for instant updates. You will have better performance with higher values
 ; but you will loose precision in moving/resizing. Sane values are below 10.
 ; Recommended is 1 to 5
 ```
@@ -410,7 +410,7 @@ If you want a **single click configuration** there are two options:
 2) The other way is to use the **Invert move and resize action with:** option in the Keyboard tab. You can then for example use Alt and Win keys as hotkeys and set the invert key to Win key. In this case using Win+Click will resize and Alt+Click will move. This is just an example!
 
 
-# Setup autostart
+# Setup auto-start
 As seen previously you can set up AltDrag to start automatically, however with the default settings the 
 User Account Control (UAC) will prompt you to authorize AltDrag to run elevated. You can disable UAC if you really hate to be prompted but it is not necessary as you can solve the problem without disabling UAC by setting up a schedule task. As described in [Issue #52](https://github.com/RamonUnch/AltDrag/issues/52).
 
@@ -427,7 +427,7 @@ Parameters for the task:
 
 ![image](https://user-images.githubusercontent.com/74856804/116984761-e083ba80-accb-11eb-8a9b-26f3a201a97d.png)
 
-2) Enable AltDrag autostart even when disconnected from AC Poser:
+2) Enable AltDrag auto-start even when disconnected from AC Poser:
 
 ![image](https://user-images.githubusercontent.com/74856804/116984808-eed1d680-accb-11eb-87de-bb640f332f2e.png)
 
