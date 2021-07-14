@@ -6,7 +6,7 @@ Use chocolatey package: https://chocolatey.org/packages/altdrag
 
 After [installing chocolatey](https://chocolatey.org/install) use the command prompt as follow:
 ```
-choco install altdarg
+choco install altdrag
 choco upgrade altdrag
 choco uninstall altdrag
 ```
