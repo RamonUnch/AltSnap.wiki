@@ -160,11 +160,15 @@ Sometimes AltDrag action interacts with a window in an unintended manner.  For e
 Program names are pretty straightforward to find. However a finer control can be done using the window's `title|class` information; they can be found for a specific window using the small target in the identify window section of the Blacklist tab. You can include all the possible names by using the `*|class` format. This is useful for most programs that have a non-constant title, for example Notepad.exe's title is actually the name of the file you are currently editing.
 The other way around can be used and you can specify `title|*` which means that all the windows that have this title regardless of their `class` name will be blacklisted. This is a much less common usage.
 
+On any `title|class` formatted blacklist you can since version 1.44 use a partial name matching. However it is limited: you can use the format: `*end of title|beginning of class*` have a look at [#64](https://github.com/RamonUnch/AltDrag/issues/64) for an exemple.
+
 The title can also be empty for example: `|Shell_TrayWnd` corresponds to the Windows task bar and has an empty title.
+
+A blacklist can be turned into a whitelist by setting ts first element to `*|*`. In this case The logic of the list is inverted.
 
 Finally more blacklists can be found in the `AltDrag.ini` file:
 - **Snaplist:** List of windows with the `name|class` format to which other windows
-  should snap. By default windows that have no borders cannot be snapped to.
+  should **always** snap. By default windows that have no borders cannot be snapped to use *|* if you want to snap to all border-less windows.
 - **MMBLower:** List of windows that should not be lowered with mouse middle
   click on the title bar. Default: `*|CASCADIA_HOSTING_WINDOW_CLASS` that
   corresponds to the Windows Terminal window.
@@ -176,6 +180,7 @@ Finally more blacklists can be found in the `AltDrag.ini` file:
 * Problem with Foxit PDF reader (fake MDI): https://github.com/RamonUnch/AltDrag/issues/47
 * More scroll problems: https://github.com/RamonUnch/AltDrag/issues/48
 * Problems with Microsoft Windows Terminal: https://github.com/RamonUnch/AltDrag/issues/11
+* Blacklist: Partial Name Match: https://github.com/RamonUnch/AltDrag/issues/64
 
 ## Advanced
 
