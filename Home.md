@@ -6,19 +6,19 @@ Use chocolatey package: https://chocolatey.org/packages/altdrag
 
 After [installing chocolatey](https://chocolatey.org/install) use the command prompt as follow:
 ```
-choco install altdrag
-choco upgrade altdrag
-choco uninstall altdrag
+choco install altsnap
+choco upgrade altsnap
+choco uninstall altsnap
 ```
-If you want to install/upgrade or uninstall altdrag.
+If you want to install/upgrade or uninstall altsnap.
 
 Also, you can use [winget](https://docs.microsoft.com/en-us/windows/package-manager/winget/) (package maintained by [**crramirez**](https://github.com/crramirez)):
 ``` 
-winget install altdrag
-winget upgrade altdrag
-winget uninstall altdrag
+winget install altsnap
+winget upgrade altsnap
+winget uninstall altsnap
 ```
-If you want to install/upgrade or uninstall altdrag.
+If you want to install/upgrade or uninstall altsnap.
 
 # General AltDrag usage
 # Tricks you should know
