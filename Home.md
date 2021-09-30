@@ -87,6 +87,17 @@ then you probably want to check the first option **Focus Windows when dragging**
 
 * You can finally ask AltDrag to automatically start at logon. Checking the option will add AltDrag to `HKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\Run`, If you want you can check Hide tray and/or Elevate to administrator privilege. In this case you will be prompted by the *User Account Control* (UAC) if you have not disabled it. See [**Setup autostart**](https://github.com/RamonUnch/AltDrag/wiki#setup-autostart) section fore more options.
 
+## Snap Layout Configuration
+
+Since AltSnap version 1.47 a zone/snap layout can be configured, similarly to the Microsoft Powertoys.FancyZones tool.
+for this you have to enable the **Snap to Layout with Shift (configure with tray menu)** option in the General section of the config dialog.
+
+At this point, you can open several **Test Windows** from the tray menu, arrange those windows as you please. an example is presented below:
+
+![Test windows to be saved as snap layout](https://github.com/RamonUnch/AltSnap/raw/main/HelpImages/SnpaLayoutEg.png)
+
+Once the windows are in the place you want, hit the **Save test windows as snap layout** menu entry from the tray. It will ask you for confirmation, hit OK, then all the test windows should close and you can start snapping to the new **Snap Layout** using the Shift key. In order to extend a window on several zones, add the Ctrl key and drag on the zones you want the window to be extended to (like with FancyZones). You can also point the cursor at a junction between two or more zones and the window wuill be extended to all the zones that are within the `InterZone` value that con be configured in the `[Zones]` section of the `.ini` file.
+
 ## Mouse
 ### Mouse actions
 As seen below you can select the action for each mouse button in a drop list. Only 5 buttons are supported because of a limitation of the Window API. For each button an action can be chosen among the following list:
