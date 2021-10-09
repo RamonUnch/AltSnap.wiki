@@ -1,16 +1,16 @@
 Original AltDrag Documentation: https://stefansundin.github.io/altdrag/doc/
 
-Download latest build here: https://github.com/RamonUnch/AltSnap/releases
+Download the latest build here: https://github.com/RamonUnch/AltSnap/releases
 
-Use chocolatey package: https://chocolatey.org/packages/altsnap
+Use the Chocolatey package: https://chocolatey.org/packages/altsnap
 
-After [installing chocolatey](https://chocolatey.org/install) use the command prompt as follow:
+After [installing Chocolatey](https://chocolatey.org/install) use the command prompt and write as follows:
 ```
 choco install altsnap
 choco upgrade altsnap
 choco uninstall altsnap
 ```
-If you want to install/upgrade or uninstall altsnap.
+If you want to install/upgrade or uninstall AltSnap.
 
 Also, you can use [winget](https://docs.microsoft.com/en-us/windows/package-manager/winget/) (package maintained by [**crramirez**](https://github.com/crramirez)):
 ``` 
@@ -18,12 +18,12 @@ winget install altsnap
 winget upgrade altsnap
 winget uninstall altsnap
 ```
-If you want to install/upgrade or uninstall altsnap.
+If you want to install/upgrade or uninstall AltSnap.
 
 # General AltSnap usage
 # Tricks you should know
-Note that those tricks are mostly the same than for the Original AltDrag
-* AltSnap will not bring windows to front by default. **Press Ctrl to bring the
+Note that those tricks are mostly the same as for the Original AltDrag
+* AltSnap will not bring windows to the front by default. **Press Ctrl to bring the
   window to front**, or configure AltSnap to do that automatically.
 * AltSnap will mimic **Aero Snap** by default, so try dragging windows to the
   edges of your monitor. Corners work too!
@@ -60,7 +60,7 @@ Note that those tricks are mostly the same than for the Original AltDrag
 
 By default when lunching AltSnap, an icon will be displayed in the tray.
 1) Icon can be left-clicked to enable/disable AltSnap.
-2) Icon can be right-clicked to display a menu
+2) Icon can be right-clicked to display a menu.
 3) Icon can be middle-clicked to open the [AltSnap.ini file](https://github.com/RamonUnch/AltSnap/wiki#directly-edit-altsnapini) (Advanced users only).
 
 * In the tray menu, the topmost option is to **Enable/Disable** AltSnap.
@@ -73,7 +73,7 @@ By default when lunching AltSnap, an icon will be displayed in the tray.
 * The first thing you may want to modify in this section is the **Language**. If you think that a translation needs improvement or if you want to make a new translation have a look at [Issue #32](https://github.com/RamonUnch/AltSnap/issues/35).
 * If you want windows to be automatically focused when you drag them (like when you drag them via the title bar), 
 then you probably want to check the first option **Focus Windows when dragging**, this way you will not need to press Ctrl.
-* If you do not want windows to automatically *snap* to fill a fraction of the monitor when you drag it towards the edges, then disable the **Mimic Aero Snap** option. The threshold from the monitor edge at which snapping occurs can be changed in the [Advanced](https://github.com/RamonUnch/AltSnap/wiki#advanced) tab
+* If you do not want windows to automatically *snap* to fill a fraction of the monitor when you drag it towards the edges, then disable the **Mimic Aero Snap** option. The threshold from the monitor edge at which snapping occurs can be changed in the [Advanced](https://github.com/RamonUnch/AltSnap/wiki#advanced) tab.
 * The **Smart Aero Snap dimensions** option will set the dimension of the snapped window to the other resized snapped windows. This also implies that a snapped then resized window will still be restored to its pre-snapped size when restored.
 * The **Resize other snapped windows with Shift** option will resize all windows that are stuck to the current window to stay stuck when you press the Shift key.
 * For Windows 8 and below only you can check the **Scroll inactive windows** option. It is useless on Windows 10 because it is built in by default in the OS.
@@ -85,7 +85,7 @@ then you probably want to check the first option **Focus Windows when dragging**
 
 ![General Tab](https://github.com/RamonUnch/AltSnap/raw/main/HelpImages/GeneralDiag.png)
 
-* You can finally ask AltSnap to automatically start at logon. Checking the option will add AltSnap to `HKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\Run`, If you want you can check Hide tray and/or Elevate to administrator privilege. In this case you will be prompted by the *User Account Control* (UAC) if you have not disabled it. See [**Setup autostart**](https://github.com/RamonUnch/AltSnap/wiki#setup-autostart) section fore more options.
+* You can finally ask AltSnap to automatically start at logon. Checking the option will add AltSnap to `HKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\Run`, If you want you can check Hide tray and/or Elevate to administrator privilege. In this case you will be prompted by the *User Account Control* (UAC) if you have not disabled it. See [**Setup autostart**](https://github.com/RamonUnch/AltSnap/wiki#setup-autostart) section for more options.
 
 ## Snap Layout Configuration
 
@@ -96,7 +96,7 @@ At this point, you can open several **Test Windows** from the tray menu, arrange
 
 ![Test windows to be saved as snap layout](https://github.com/RamonUnch/AltSnap/raw/main/HelpImages/SnpaLayoutEg.png)
 
-Once the windows are in the place you want, hit the **Save test windows as snap layout** menu entry from the tray. It will ask you for confirmation, hit OK, then all the test windows should close and you can start snapping to the new **Snap Layout** using the Shift key. In order to extend a window on several zones, add the Ctrl key and drag on the zones you want the window to be extended to (like with FancyZones). You can also point the cursor at a junction between two or more zones and the window wuill be extended to all the zones that are within the `InterZone` value that con be configured in the `[Zones]` section of the `.ini` file.
+Once the windows are in the place you want, hit the **Save test windows as snap layout** menu entry from the tray. It will ask you for confirmation, hit OK, then all the test windows should close and you can start snapping to the new **Snap Layout** using the Shift key. In order to extend a window on several zones, add the Ctrl key and drag on the zones you want the window to be extended to (like with FancyZones). You can also point the cursor at a junction between two or more zones and the window will be extended to all the zones that are within the `InterZone` value that con be configured in the `[Zones]` section of the `.ini` file.
 
 ## Mouse
 ### Mouse actions
@@ -120,7 +120,7 @@ As seen below you can select the action for each mouse button in a drop list. On
 
 For the scroll wheel, an action can be selected too but the options are not all the same:
 * **Alt+Tab:** will let you use the scroll wheel to switch focus between windows. It is similar to the Alt+Tab shortcut with the difference that it supports MDI windows and also ignores all the minimized windows.
-* **Volume:** changes the global volume for windows Vista and later and only changes the waveOut volume for windows XP and below. Use Shift if you want to increase the rate at which the volume is changed.
+* **Volume:** changes the global volume for windows Vista and later and only changes the waveOut volume for Windows XP and below. Use Shift if you want to increase the rate at which the volume is changed.
 * **Transparency:** Adjust the transparency of the pointed window with the wheel. Use shift to decrease the rate at which transparency changes. This action requires Windows 2000 or later and can be more finely configured by [editing the ini file](https://github.com/RamonUnch/AltSnap/wiki#directly-edit-altsnapini).
 * **Lower window:** Lower the window on scroll down, pushes the window to the front with wheel Up, use shift to minimize/maximize.
 * **Roll/Unroll window:** roll the window in its title bar with wheel up and unroll on wheel down.
@@ -171,7 +171,7 @@ Sometimes AltSnap action interacts with a window in an unintended manner.  For e
 Program names are pretty straightforward to find. However a finer control can be done using the window's `title|class` information; they can be found for a specific window using the small target in the identify window section of the Blacklist tab. You can include all the possible names by using the `*|class` format. This is useful for most programs that have a non-constant title, for example Notepad.exe's title is actually the name of the file you are currently editing.
 The other way around can be used and you can specify `title|*` which means that all the windows that have this title regardless of their `class` name will be blacklisted. This is a much less common usage.
 
-On any `title|class` formatted blacklist you can since version 1.44 use a partial name matching. However it is limited: you can use the format: `*end of title|beginning of class*` have a look at [#64](https://github.com/RamonUnch/AltSnap/issues/64) for an exemple.
+On any `title|class` formatted blacklist you can since version 1.44 use a partial name matching. However it is limited: you can use the format: `*end of title|beginning of class*` have a look at [#64](https://github.com/RamonUnch/AltSnap/issues/64) for an example.
 
 The title can also be empty for example: `|Shell_TrayWnd` corresponds to the Windows task bar and has an empty title.
 
