@@ -113,6 +113,8 @@ As seen below you can select the action for each mouse button in a drop list. On
 * **Toggle always on top:** Forces a window to be always on top of others, click again to disable.
 * **Toggle borderless:** Remove the windows borders and title bar. Use Shift if you want to only remove title bar and not the resizing borders.
 * **Center window on screen:** Center the clicked window on the monitor in which the cursor is.
+* **Maximize Vertically:** Maximize the window vertically in the current monitor without moving, use Shift to maximize horizontally.
+* **Minimize other windows:** Minimizes/Restore all the other windows like **Aero shake** or the `Win+Home` shortcut on Windows 7+. If you add shift it will only minimize windows on the current monitor.
 * **Action menu:** If you want to have all the above options available use this one: It will popup a menu with all previously listed options.
 * **Nothing**
 
@@ -137,15 +139,16 @@ This version of AltSnap allows to be activated with a mouse button. You can chec
 ## Keyboard
 is one of the most important parts of the configuration and especially the **Hotkeys** bottom section, which lets you choose with which keys AltSnap will be activated. Default is left and right Alt, but you can also select the left and/or right WinKey or Ctrl. Ctrl is not recommended though because Ctrl+click is a very common shortcut in windows. 
 
-By default AltSnap will activate if you press any of the selected Hotkeys, however you can **Use a two keys combo to activate** and in this case you will need to have two of the keys to be pressed at the same time for AltSnap to activate. in this section you can also chose a key that when pressed will **Invert move and resize actions**. this can be used if you want to use a the same mouse button to move and resize a window by using a different key combo more details in the the [I got only one button](https://github.com/RamonUnch/AltSnap/wiki#i-only-got-one-mouse-button-how-can-i-move-and-resize-a-window)section.
+By default AltSnap will activate if you press any of the selected Hotkeys, however you can **Use a two keys combo to activate** and in this case you will need to have two of the keys to be pressed at the same time for AltSnap to activate. in this section you can also chose a key that when pressed will activate an Alternate action that can be set in the Mouse tab and above. This can be used if you want to use a the same mouse button to move and resize a window by using a different key combo more details in the the [I got only one button](https://github.com/RamonUnch/AltSnap/wiki#i-only-got-one-mouse-button-how-can-i-move-and-resize-a-window)section.
 
 ![Keyboard Tab](https://github.com/RamonUnch/AltSnap/raw/main/HelpImages/KeyboardDiag.png)
 
 In the top **Keyboard** section you can select an **Action without click:** from the same list as the actions available for mouse buttons. this is useful especially for a touch-pad configuration, where you do not want to press a key and click at the same time. Of course it is more intrusive and not recommended for typical keyboard+Mouse config and also the key combo option is also recommended in this case.
 
-Finally you have two special options that enable keyboard only shortcuts.
+Finally you have a few special options that enable keyboard only shortcuts.
 * **Pause process on Alt+Shift+Pause (Alt+Pause to resume)**, that can come handy for some special cases but relies on undocumented API available only in Windows XP and later. **Use with caution**.
 * **Kill Process on Ctrl+Alt+F4**, that insta-kill the pointed program. Be careful with this option and only use it on programs that can not be closed or that take forever to terminate. Again **use with caution**
+* **Suspend/Resume AltSnap based on the Scroll lock state**. Checking this option will ensure AltSnap is only enabled when ScrollLock is ON on your keyboard. This useful if you like to disable and re-enable AltSnap often. If you want AltSnap to be enabled when Scroll Lock is OFF instead, you can invert the behavior of this setting by manually editing the .ini file and setting `ScrollLockState=3` in the `[Input]` section.
 
 ## Blacklists
 Sometimes AltSnap action interacts with a window in an unintended manner.  For example, if you use Alt+Click on a specific window and you do not want AltSnap to move the window you can add the window name to the windows blacklist.  All the list are comma separated and take no spaces before the comma.  A space can be present in the item itself or before the item.
@@ -184,6 +187,9 @@ Finally more blacklists can be found in the `AltSnap.ini` file:
   click on the title bar. Default: `*|CASCADIA_HOSTING_WINDOW_CLASS` that
   corresponds to the Windows Terminal window.
 - **SSizeMove:** List of windows to which the WM_ENTERSIZEMOVE / WM_EXITSIZEMOVE messages will not be sent. This is useful for some buggy applications such as iTunes. Keep the default value (`*|iTunes`), unless you know what you are doing.
+- **AResize:** List of windows that AltSnap should always consider as resizable. Only applies when `ResizeAll=0`. Default: `*|SunAwtDialog` for MATLAB's help. To be used if you are not using the **Resize All windows** option and need to resize a specific window
+- **NCHittest:** List of windows for which AltSnap should try directly to question the ancestor window for the Hit-Test, in order to know where the title bar is. Default is `*|ApplicationFrameWindow,*|SDL_app`. You should not modify it unless you know what you are doing.
+
 
 **List of issues in which blacklist was a solution:** 
 * Question about scroll action: https://github.com/RamonUnch/AltSnap/issues/25
@@ -219,6 +225,9 @@ To test metrics options, I advise to click on the **Test Window** button. it wil
 * **Toggle maximized state with right-click while moving:** While moving a window you can press the **Resize** mouse button and the window maximized will be enabled/disabled. This is useful for multiple monitor setups in particular.
 * **Restore window with single click like original AltDrag:** Older versions Of AltDrag would restore a snapped or a maximized window with a simple Alt+click. With the newer AltSnap this "bug" was fixed and the window is restored only if a drag occurs. If you prefer the old behavior you can enable it here.
 * **Enable on full screen windows:** Older versions of AltSnap were completely disabled on full screen windows. However I found that it can be desirable to be able to move a full-screen window. Uncheck this option if you play many video games (that are full screen windows), and want AltSnap to not interact with them.
+* **Use AltSnap for normal title bar movement:** AltSnap will even grab the windows you drag via a simple click in the title bar and move it instead of letting Windows handeling the movement. This may be nice if you want snapping to be more consistent.
+
+* **Restore FancyZones snapped windows:** Check if you are using Microsoft Powertoy's FancyZones and you want AltSnap to be able to restore the FancyZones-snapped windows to their previous dimensions. Note that the 64 bit build of AltSnap is necessary for this.
 
 ## Directly edit AltSnap.ini
 
@@ -276,9 +285,18 @@ Snaplist=*|BaseWindow_RootWnd,*|SkinWnd,*|ChatSkinWnd,*|SpotifyMainWindow,*|USur
 MMBLower=*|CASCADIA_HOSTING_WINDOW_CLASS
 ; List of windows that should NOT be lowered by middle click on the title bar.
 
+AResize=*|SunAwtDialog
+; List of windows that AltSnap should consider as resizeable
+; Only applies when ResizeAll=0
+; eg: *|SunAwtDialog for MATLAB's help.
+
 SSizeMove=*|iTunes
 ; List of windows to which the WM_ENTERSIZEMOVE / WM_EXITSIZEMOVE messages will NOT
 ; be sent. Keep the default value unless you know what you are doing.
+
+NCHittest=*|ApplicationFrameWindow,*|SDL_app
+; List of windows for which AltSnap should try directly to question the
+; ancestor window for the Hittest, in order to know where the title bar is.
 ```
 Be careful when editing those blacklists to respect the syntax, and to test that the intended effect is obtained.
 
@@ -305,6 +323,11 @@ AlphaDelta=64
 AlphaDeltaShift=8
 ; Alpha step for the transparency action, from -128 to +127 (default 64).
 ; The other value is applied when Shift is pressed (default 8).
+
+SnapGap=0
+; Gap in pixels from -128 to +127 between snapped windows and monitors sides.
+; Use negative values if you want an overlap, default is 0
+; I suggest -1 under Win10.
 ```
 Use negative values for the _AlphaDelta*_ in order to invert the wheel behavior.
 
