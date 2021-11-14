@@ -182,7 +182,7 @@ A blacklist can be turned into a whitelist by setting ts first element to `*|*`.
 
 Finally more blacklists can be found in the `AltSnap.ini` file:
 - **Snaplist:** List of windows with the `name|class` format to which other windows
-  should **always** snap. By default windows that have no borders cannot be snapped to use *|* if you want to snap to all border-less windows.
+  should **always** snap. By default windows that have no borders cannot be snapped to use `*|*` if you want to snap to all border-less windows.
 - **MMBLower:** List of windows that should not be lowered with mouse middle
   click on the title bar. Default: `*|CASCADIA_HOSTING_WINDOW_CLASS` that
   corresponds to the Windows Terminal window.
