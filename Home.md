@@ -98,6 +98,8 @@ At this point, you can open several **Test Windows** from the tray menu, arrange
 
 Once the windows are in the place you want, hit the **Save test windows as snap layout** menu entry from the tray. It will ask you for confirmation, hit OK, then all the test windows should close and you can start snapping to the new **Snap Layout** using the Shift key. In order to extend a window on several zones, add the Ctrl key and drag on the zones you want the window to be extended to (like with FancyZones). You can also point the cursor at a junction between two or more zones and the window will be extended to all the zones that are within the `InterZone` value that con be configured in the `[Zones]` section of the `.ini` file.
 
+**Advice:** for the best FancyZones integration, once you setup your zones under FancyZones, recreate it with the test windows (using FancyZones), then save them to AltSnap, Once you have done that be sure to check the **Restore Snapped windows with normal move** and the **Restor FancyZones snapped windows** options in the Advanced tab of the config.
+
 ## Mouse
 ### Mouse actions
 As seen below you can select the action for each mouse button in a drop list. Only 5 buttons are supported because of a limitation of the Window API. For each button an action can be chosen among the following list:
