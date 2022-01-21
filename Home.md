@@ -162,6 +162,8 @@ You then got a couple more options. You can check the
 ### Activate with click
 This version of AltSnap allows to be activated with a mouse button. You can check the buttons you want to use, however be careful as the button will be reserved by AltSnap if it is checked. This is why I recommend using only extended buttons. Another notable feature is that if the button is also setup for an action, the action will then automatically performed upon its press. so if you set for example Mouse Button 4 to Move window and as an activator (Hotclick) then you simply will need to press the Mouse button 4 in order to move a window.
 
+Finally you can check the **Move windows with a long left-click** option and if you perform a "long click" ie: hold left-click down without moving the mouse for more than the double click delay, then the window will be grabbed by AltSnap. This may come particularly handy if you have trouble combining the mouse and keyboard. Note that a normal click will always be generated, so if you long click a button it will click it as well! This is not intentional but there is no way around it from what I know. For this reason, only the left-click for the move action is supported.
+
 ## Keyboard
 is one of the most important parts of the configuration and especially the **Hotkeys** bottom section, which lets you choose with which keys AltSnap will be activated. Default is left and right Alt, but you can also select the left and/or right WinKey or Ctrl. Ctrl is not recommended though because Ctrl+click is a very common shortcut in windows. 
 
@@ -252,8 +254,8 @@ To test metrics options, I advise to click on the **Test Window** button. it wil
 * **Restore window with single click like original AltDrag:** Older versions Of AltDrag would restore a snapped or a maximized window with a simple Alt+click. With the newer AltSnap this "bug" was fixed and the window is restored only if a drag occurs. If you prefer the old behavior you can enable it here.
 * **Enable on full screen windows:** Older versions of AltSnap were completely disabled on full screen windows. However I found that it can be desirable to be able to move a full-screen window. Uncheck this option if you play many video games (that are full screen windows), and want AltSnap to not interact with them.
 * **Use AltSnap for normal title bar movement:** AltSnap will even grab the windows you drag via a simple click in the title bar and move it instead of letting Windows handeling the movement. This may be nice if you want snapping to be more consistent.
-
 * **Restore FancyZones snapped windows:** Check if you are using Microsoft Powertoy's FancyZones and you want AltSnap to be able to restore the FancyZones-snapped windows to their previous dimensions. Note that the 64 bit build of AltSnap is necessary for this.
+* **Never restore AltSnapped windows:** If you check this option, AltSnap will no longer restore the old size of a window, when moving it. It will still restore windows that have been snapped by Windows via their title-bar.
 
 ## Directly edit AltSnap.ini
 
@@ -263,12 +265,12 @@ By middle-clicking on the tray icon, you will see the AltSnap.ini file open in y
 Several important settings can be edited only via the ini file to avoid accidental modification.
 ```
 In the [input] section:
-Killkeys=09 4C 2E
-; Keys that will disable Alt when pressed down!
-; Space separated hexadecimal values.
+Killkeys=09 2E
+; Keys that will disable AltSnap when pressed down!
+; Space-separated hexadecimal values.
+; All keys from A-Z always disable AltSnap, so do not add them here.
 ; Default is TAB: 09 (for DisplayFusion's Alt+Tab).
-; L: 4C for Win+L
-; 2E for the DEL key (for Ctrl+Alt+DEL)
+; 2E for the DEL key (for Ctrl+Alt+DEL).
 ```
 Those kill keys are useful for a Alt+KEY that will focus an elevated window.
 This avoids the "Alt gets stuck" problem. Note that you can always pres ESC to reset AltSnap's state.
