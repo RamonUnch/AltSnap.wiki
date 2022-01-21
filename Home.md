@@ -75,11 +75,13 @@ By default when lunching AltSnap, an icon will be displayed in the tray.
 then you probably want to check the first option **Focus Windows when dragging**, this way you will not need to press Ctrl.
 * If you do not want windows to automatically *snap* to fill a fraction of the monitor when you drag it towards the edges, then disable the **Mimic Aero Snap** option. The threshold from the monitor edge at which snapping occurs can be changed in the [Advanced](https://github.com/RamonUnch/AltSnap/wiki#advanced) tab.
 * The **Smart Aero Snap dimensions** option will set the dimension of the snapped window to the other resized snapped windows. This also implies that a snapped then resized window will still be restored to its pre-snapped size when restored.
-* The **Resize other snapped windows with Shift** option will resize all windows that are stuck to the current window to stay stuck when you press the Shift key.
+* The **Smarter Aero Snap dimensions** option will make diemntions even smarter by considering any window that is arranged on monitor side/corners, even if they are not technically in the *snapped* state. Its effects only applies when the **Smart Aero Snap dimensions** is enabled.
+* The **Resize other snapped windows with Shift** option will resize all windows that are stuck to the current window to stay stuck when you press 
+the Shift key.
 * For Windows 8 and below only you can check the **Scroll inactive windows** option. It is useless on Windows 10 because it is built in by default in the OS.
 * You can enable/disable the support of Multiple Document Interfaces (MDI) using the **MDI support** option see [Issue #47](https://github.com/RamonUnch/AltSnap/issues/47#issuecomment-811687029) for more details.
 * If you do not use desktop composition under Windows Vista/7 or below, then for improved performances you can uncheck the **Drag full windows** option. In this case only a hollow square will be displayed when moving a window.
-* By default AltSnap does **resize all the windows**. If you want AltSnap to resize only windows that are designed to, you can uncheck this option. 
+* By default AltSnap does **resize all the windows**. If you want AltSnap to resize only windows that are designed to, you can uncheck this option.  If there is a specific list of windows that you want AltSnap to still resize with this option disabled, then have a look at the `AResize` list in the `[Blacklist]` section of the ini file.
 * The **Snap windows edges** drop-list option serves to select how windows borders will snap to *screen borders* and possibly *outside of windows* or finally even *inside windows*. The option can be disabled and all edge-to-edge snapping can be enabled by holding Shift for the movement. The threshold in pixels for which snapping should occur can be set in the [Advanced](https://github.com/RamonUnch/AltSnap/wiki#advanced) tab.
 * By default when you resize a window from the central region, the windows resizes in **all directions**. This can be changed to the **bottom-right** mode or into a **Move window**.
 
@@ -88,7 +90,7 @@ then you probably want to check the first option **Focus Windows when dragging**
 * You can finally ask AltSnap to automatically start at logon. Checking the option will add AltSnap to `HKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\Run`, If you want you can check Hide tray and/or Elevate to administrator privilege. In this case you will be prompted by the *User Account Control* (UAC) if you have not disabled it. See [**Setup autostart**](https://github.com/RamonUnch/AltSnap/wiki#setup-autostart) section for more options.
 
 ## Snap Layout Configuration
-
+### Custom Snap Layout mode
 Since AltSnap version 1.47 a zone/snap layout can be configured, similarly to the Microsoft Powertoys.FancyZones tool.
 for this you have to enable the **Snap to Layout with Shift (configure with tray menu)** option in the General section of the config dialog.
 
@@ -99,6 +101,28 @@ At this point, you can open several **Test Windows** from the tray menu, arrange
 Once the windows are in the place you want, hit the **Save test windows as snap layout** menu entry from the tray. It will ask you for confirmation, hit OK, then all the test windows should close and you can start snapping to the new **Snap Layout** using the Shift key. In order to extend a window on several zones, add the Ctrl key and drag on the zones you want the window to be extended to (like with FancyZones). You can also point the cursor at a junction between two or more zones and the window will be extended to all the zones that are within the `InterZone` value that con be configured in the `[Zones]` section of the `.ini` file.
 
 **Advice:** for the best FancyZones integration, once you setup your zones under FancyZones, recreate it with the test windows (using FancyZones), then save them to AltSnap, Once you have done that be sure to check the **Restore Snapped windows with normal move** and the **Restor FancyZones snapped windows** options in the Advanced tab of the config.
+
+### Grid Mode
+
+Since AltSnap 1.49, the zones can be setup in a simple grid mode, for this you need to directly edit the .ini file:
+```
+In the [Zones] section:
+
+UseZones=0
+; If set to 1, enables Snap Layouts (Zones)
+; If set to 3, enables Grid mode (configure below)
+; If 4 is added window is extended without Ctrl.
+; recomended is UseZones=1 for normal "Custom Snap Layout" mode
+; and 3+4 => UseZones=7 for "Grid" mode.
+
+; If you set UseZones to 3 or 7 then you enabled the
+; GRID MODE that simply cuts each screen into 'parts'.
+; You can set the number of parts below:
+GridNx=3
+; Number of grid columns
+GridNy=2
+; Number of grid lines
+```
 
 ## Mouse
 ### Mouse actions
