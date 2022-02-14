@@ -397,7 +397,10 @@ If you are using complex shortcuts implying Alt+clicks or Alt+scroll wheel in a 
 ### Some windows cannot be moved!
 This is a common issue and the reason is that with Windows Vista and later you can have a window in your current user desktop that is elevated to administrator privilege. Those windows will capture the input without AltSnap being informed. This is a very good idea because it means that all normal programs will be unable to check the passwords you type in your admin programs.
 
-If you want to be able to move the elevated windows with AltSnap you need to run it **elevated**. You can do this temporarily by using the "Elevate" option in the tray menu (the UAC will prompt you). You can also do it automatically when AltSnap starts in the General tab.
+If you want to be able to move the elevated windows with AltSnap you need to run it **elevated**. You can do this temporarily by using the "Elevate" option in the tray menu (the UAC will prompt you). You can also do it automatically when AltSnap starts in the General tab. Finally if you want AltSnap to start automatically in elevated mode without UAC prompt, see the [Setup autostart](https://github.com/RamonUnch/AltSnap/wiki#setup-autostart) section.
+
+#### Issues that were fixed using elevated mode:
+* Kodi window not affected [(#161)](https://github.com/RamonUnch/AltSnap/issues/161)
 
 ### AltSnap does not save my settings!
 This is probably for the same reason as above. By default AltSnap will install in your `%AppData%` directory, but many of you will prefer to install it in the `Program Files (x86)` directory. In this later case you need AltSnap to be run Elevated if you want to edit the config, because it is for now saved as AltSnap.ini in the AltSnap directory.
