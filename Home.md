@@ -149,7 +149,7 @@ As seen below you can select the action for each mouse button in a drop list. On
 
 For the scroll wheel, an action can be selected too but the options are not all the same:
 * **Alt+Tab:** will let you use the scroll wheel to switch focus between windows. It is similar to the Alt+Tab shortcut with the difference that it supports MDI windows and also ignores all the minimized windows.
-* **Volume:** changes the global volume for windows Vista and later and only changes the waveOut volume for Windows XP and below. Use Shift if you want to increase the rate at which the volume is changed.
+* **Volume:** changes the global volume by sending multi-media keys (Window 2000 and later). Use Shift if you want to increase the rate at which the volume is changed.
 * **Transparency:** Adjust the transparency of the pointed window with the wheel. Use shift to decrease the rate at which transparency changes. This action requires Windows 2000 or later and can be more finely configured by [editing the ini file](https://github.com/RamonUnch/AltSnap/wiki#directly-edit-altsnapini).
 * **Lower window:** Lower the window on scroll down, pushes the window to the front with wheel Up, use shift to minimize/maximize.
 * **Roll/Unroll window:** roll the window in its title bar with wheel up and unroll on wheel down.
