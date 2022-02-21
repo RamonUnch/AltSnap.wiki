@@ -21,6 +21,14 @@ winget uninstall altsnap
 If you want to install/upgrade or uninstall AltSnap.
 
 # General AltSnap usage
+When you first start AltSnap, you will be able to move and resize windows like on Linux, using Alt+left-click to move and Alt+right-click to resize a window. Resizing direction is chosen according to the closest side/corner that you clicked in the window:
+
+![General Tab](https://github.com/RamonUnch/AltSnap/raw/main/HelpImages/TestWindow.png)
+
+This is far easier than clicking very precisely in the title bar for moving or on the windows sides or corners to resize. This is a huge advantage of Linux that is now ported to the Windows OS.
+
+AltSnap Shows a small icon in the notification area (tray), I suggest you configure your notification area to always show it. A single left-click on this tray icon will disable or re-enable AltSnap. When AltSnap is disabled it will no more interfere with the system, this is advised bofore launching a video game for example.
+
 # Tricks you should know
 Note that those tricks are mostly the same as for the Original AltDrag
 * AltSnap will not bring windows to the front by default. **Press Ctrl to bring the
