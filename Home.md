@@ -35,21 +35,23 @@ Note that those tricks are mostly the same as for the Original AltDrag
   window to front**, or configure AltSnap to do that automatically.
 * AltSnap will mimic **Aero Snap** by default, so try dragging windows to the
   edges of your monitor. Corners work too!
-* If you use **multiple monitors**, you can hold Ctrl or Shift while dragging to
+* If you use **multiple monitors**, you can hold Ctrl while dragging to
   **trap the window within the current monitor**. This is particularly useful if
   you want to Aero Snap at edges between monitors.
-* While dragging, **windows borders will snap to each-other**. This behavior can
+* While dragging, **windows borders will snap to each-other** like magnets. This behavior can
   be changed in the config. If you disable it you can still press Shift while
   dragging to force windows borders to snap to each other.
 * If you have automatic snapping enabled, you can temporarily disable it by
-  pressing the space bar while dragging.
+  pressing the space bar while dragging, pressing space again will re-enable it.
 * If you are moving a window you can press the right mouse button to **toggle
-  the maximized state**.
+  the maximized state**. Also the Resize6Move combo will snap the window in
+  the corresponding side/corner.
 * If you use the scroll wheel to change the volume, you can hold shift to
   increase the rate the volume is changed. If you use the scroll wheel to
   change the transparency, you can hold shift to decrease the rate the
   transparency is changed.
-* If you have **Scroll inactive windows** enabled, you can hold the Shift key to
+* If you have **Scroll inactive windows** enabled (Windows 8 and below),
+  you can hold the Shift key to
   scroll horizontally. Note that this requires that the program has support
   for normal horizontal mouse wheel scrolling, which not all programs have.
 * If you can't move a particular window, try **elevating AltSnap**.
@@ -59,10 +61,14 @@ Note that those tricks are mostly the same as for the Original AltDrag
   program, you can use the Winkey instead of Alt. If this is not enough
   or if you do not want to use the Winkey, you can hit Ctrl and release it
   while keeping Alt pressed and then click.
+* **Alt+Long Click**, will forward the alt+click to the pointed window,
+  you can setup AltSnap so that it never block alt+click but you will no
+  longer be able to use double-click actions.
 * **A key combo** can be used in order to activate AltSnap, this allows using
-  Alt+Winkey to drag windows and leaves alone the Win+Click and the Alt+Click
+  Alt+Winkey+Click to drag windows and leaves alone the Win+Click and the Alt+Click
   that some programs may require.
 * Try to add the **Shift modifier key** for any action, usually it has an effect.
+* **FancyZones** integration has been added look at the options fore more details.
 
 # Configuration
 
