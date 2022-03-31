@@ -494,16 +494,16 @@ Parameters for the task:
 
 1) Run as Users and highest privilege
 
-![image](https://user-images.githubusercontent.com/74856804/116984761-e083ba80-accb-11eb-8a9b-26f3a201a97d.png)
+![General Tab](https://github.com/RamonUnch/AltSnap/raw/main/HelpImages/taskmgr1.png)
 
 2) Enable AltSnap auto-start even when disconnected from AC Poser:
 
-![image](https://user-images.githubusercontent.com/74856804/116984808-eed1d680-accb-11eb-87de-bb640f332f2e.png)
+![General Tab](https://github.com/RamonUnch/AltSnap/raw/main/HelpImages/taskmgr2.png)
 
 3) Do not kill AltSnap After 3 days!
 
-![image](https://user-images.githubusercontent.com/74856804/116984999-348e9f00-accc-11eb-9e55-b0780cd7f3c2.png)
+![General Tab](https://github.com/RamonUnch/AltSnap/raw/main/HelpImages/taskmgr3.png)
 
 4) Add a 10s delay to startup to avoid AltSnap being lunched before the session fully initialized.
 
-![image](https://user-images.githubusercontent.com/74856804/116985409-b5e63180-accc-11eb-89fa-c93a720e6e97.png)
+![General Tab](https://github.com/RamonUnch/AltSnap/raw/main/HelpImages/taskmgr3.png)
