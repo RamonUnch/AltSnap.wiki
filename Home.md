@@ -479,12 +479,14 @@ If you want a **single click configuration** there are two options:
 2) The other way is to use the **Invert move and resize action with:** option in the Keyboard tab. You can then for example use Alt and Win keys as hotkeys and set the invert key to Win key. In this case using Win+Click will resize and Alt+Click will move. This is just an example!
 
 ### Option to close all unresponsive programs
-In the case a program is not responding Windows will not let AltSnap get a handle to the window but will instead give the handle to a "Ghost" window. Because of this It is impossible to kill unresponsive programs in some cases. See [issue #134](https://github.com/RamonUnch/AltSnap/issues/134) for more details.
+In the case a program is not responding Windows will not let AltSnap get a handle to the window but will instead give the handle to a "Ghost" window. Because of this It is impossible to kill unresponsive programs in some cases. See [issue #134](https://github.com/RamonUnch/AltSnap/issues/134#issuecomment-1116078649) for more details.
 You can however use this command to kill all programs that are not responding:
 ```
 taskkill.exe /F /FI "status eq NOT RESPONDING" /FI "IMAGENAME ne AltSnap.exe" /FI "IMAGENAME ne dwm.exe"  /FI "IMAGENAME ne explorer.exe"
 ```
-This will kill all unresponsive application except AltSnap.exe dwm.exe and explorer.exe You can include this in an AHK script:
+This will kill all unresponsive application except AltSnap.exe dwm.exe and explorer.exe
+
+You can include this in an AHK script:
 ```
 ^+!F4::
 Run, taskkill.exe
@@ -494,6 +496,10 @@ Run, taskkill.exe
 /FI "IMAGENAME ne explorer.exe"
 ,,hide
 ```
+`^` = Ctrl
+`+` = Shift
+`!` = Alt
+`,,hide` = Don't show cmd window
 
 # Setup auto-start
 As seen previously you can set up AltSnap to start automatically, however with the default settings the 
