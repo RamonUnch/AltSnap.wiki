@@ -190,7 +190,7 @@ In the top **Keyboard** section you can select an **Action without click:** from
 
 Finally you have a few special options that enable keyboard only shortcuts.
 * **Pause process on Alt+Shift+Pause (Alt+Pause to resume)**, that can come handy for some special cases but relies on undocumented API available only in Windows XP and later. **Use with caution**.
-* **Kill Process on Ctrl+Alt+F4**, that insta-kill the pointed program. Be careful with this option and only use it on programs that can not be closed or that take forever to terminate. Again **use with caution**
+* **Kill Process on Ctrl+Alt+F4**, that insta-kill the pointed program. Be careful with this option and only use it on programs that can not be closed or that take forever to terminate. Again **use with caution**. If you want more power you can have a look at the AHK script proposed by Yarrio69 ([issue #134](https://github.com/RamonUnch/AltSnap/issues/134)) Also described below.
 * **Suspend/Resume AltSnap based on the Scroll lock state**. Checking this option will ensure AltSnap is only enabled when ScrollLock is ON on your keyboard. This useful if you like to disable and re-enable AltSnap often. If you want AltSnap to be enabled when Scroll Lock is OFF instead, you can invert the behavior of this setting by manually editing the .ini file and setting `ScrollLockState=3` in the `[Input]` section.
 
 ## Blacklists
@@ -478,6 +478,22 @@ If you want a **single click configuration** there are two options:
 1) Set the **Center resize mode** to **Move** in the General config tab and set the action of your click to **Resize**. In this case the window will move when you Alt+click on its central fraction and will be resized on the sides/corners. You also probably want to increase the **Center Fraction** value in the Advanced tab.
 2) The other way is to use the **Invert move and resize action with:** option in the Keyboard tab. You can then for example use Alt and Win keys as hotkeys and set the invert key to Win key. In this case using Win+Click will resize and Alt+Click will move. This is just an example!
 
+### Option to close all unresponsive programs
+In the case a program is not responding Windows will not let AltSnap get a handle to the window but will instead give the handle to a "Ghost" window. Because of this It is impossible to kill unresponsive programs in some cases. See [issue #134](https://github.com/RamonUnch/AltSnap/issues/134) for more details.
+You can however use this command to kill all programs that are not responding:
+```
+taskkill.exe /F /FI "status eq NOT RESPONDING" /FI "IMAGENAME ne AltSnap.exe" /FI "IMAGENAME ne dwm.exe"  /FI "IMAGENAME ne explorer.exe"
+```
+This will kill all unresponsive application except AltSnap.exe dwm.exe and explorer.exe You can include this in an AHK script:
+```
+^+!F4::
+Run, taskkill.exe
+/F /FI "status eq NOT RESPONDING"
+/FI "IMAGENAME ne AltSnap.exe"
+/FI "IMAGENAME ne dwm.exe"
+/FI "IMAGENAME ne explorer.exe"
+,,hide
+```
 
 # Setup auto-start
 As seen previously you can set up AltSnap to start automatically, however with the default settings the 
