@@ -20,6 +20,13 @@ winget uninstall altsnap
 ```
 If you want to install/upgrade or uninstall AltSnap.
 
+You can also use the [Scoop package](https://scoop.sh/#/apps?q=altsnap&s=0&d=1&o=true) that is part of the extra bucket
+
+```
+scoop bucket add extras
+scoop install extras/altsnap
+```
+To install AltSnap
 # General AltSnap usage
 When you first start AltSnap, you will be able to move and resize windows like on Linux, using Alt+left-click to move and Alt+right-click to resize a window. Resizing direction is chosen according to the closest side/corner that you clicked in the window:
 
