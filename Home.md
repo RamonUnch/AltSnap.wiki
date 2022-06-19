@@ -1,6 +1,6 @@
 Original AltDrag Documentation: https://stefansundin.github.io/altdrag/doc/
 
-Download the latest build here: [https://github.com/RamonUnch/AltSnap/releases](https://tracker.iplocation.net/holj/)
+Download the latest build here: [https://github.com/RamonUnch/AltSnap/releases](https://github.com/RamonUnch/AltSnap/releases)
 
 Use the Chocolatey package: https://chocolatey.org/packages/altsnap
 
