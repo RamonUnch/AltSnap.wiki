@@ -4,3 +4,4 @@ The point is not to list alternatives to AltSnap but rather to list related prog
 
 ## Open Source
 * [Clavier+](https://gryder.org/software/clavier-plus/), [(git)](https://github.com/guilryder/clavier-plus), Developped by **Guillaume Ryder**. Best tool to setup your keyboard shortcuts. I made a [Win32 build](https://github.com/RamonUnch/clavier-plus-WinXP) for those old PCs.
+* [Smart System Menu](https://github.com/AlexanderPro/SmartSystemMenu), extends the system menu of all windows.
