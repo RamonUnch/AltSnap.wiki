@@ -443,6 +443,9 @@ You can also use this command in the command prompt (does not need to be admin-e
 REG add "HKCU\Control Panel\Sound" /v Beep /t REG_SZ /d No /f
 ```
 
+### I cannot snap a window to a border-less window
+This is actually a feature, however since AltSnap version 1.53 you will always be able to sanp to a windows that was made border-less via AltSnap. If you want to sanp to a given border-less window you must add it to the Snaplist. See [Issue #185](https://github.com/RamonUnch/AltSnap/issues/185) for more details.
+
 ### Accelerators are invisible in the action menu.
 By default since Windows XP Microsoft decided to hide the accelerators keys in all the menu and dialog boxes unless you press the Alt key.
 This is very annoying for all the options you did not learn by heart using older windows and this is also a problem for newer programs.
