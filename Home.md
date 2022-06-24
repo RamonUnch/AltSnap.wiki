@@ -1,5 +1,6 @@
 Original AltDrag Documentation: https://stefansundin.github.io/altdrag/doc/
 
+# Installation
 Download the latest build here: [https://github.com/RamonUnch/AltSnap/releases](https://github.com/RamonUnch/AltSnap/releases)
 
 Use the Chocolatey package: https://chocolatey.org/packages/altsnap
@@ -27,6 +28,9 @@ scoop bucket add extras
 scoop install extras/altsnap
 ```
 To install AltSnap
+
+If you want to use the **portable version**, then download the `AltSnapX.XXbin(_x64).zip` on the [release page](https://github.com/RamonUnch/AltSnap/releases) and extract the zip in the directory of your choice. If you want to Update AltSnap without loosing the config, then you should not over wright your `AltSnap.ini` file with the version that is in the zip file ([Issue #176](https://github.com/RamonUnch/AltSnap/issues/176)).
+
 # General AltSnap usage
 When you first start AltSnap, you will be able to move and resize windows like on Linux, using Alt+left-click to move and Alt+right-click to resize a window. Resizing direction is chosen according to the closest side/corner that you clicked in the window:
 
@@ -34,7 +38,7 @@ When you first start AltSnap, you will be able to move and resize windows like o
 
 This is far easier than clicking very precisely in the title bar for moving or on the windows sides or corners to resize. This is a huge advantage of Linux that is now ported to the Windows OS.
 
-AltSnap Shows a small icon in the notification area (tray), I suggest you configure your notification area to always show it. A single left-click on this tray icon will disable or re-enable AltSnap. When AltSnap is disabled it will no more interfere with the system, this is advised bofore launching a video game for example.
+AltSnap Shows a small icon in the notification area (tray), I suggest you configure your notification area to always show it. A single left-click on this tray icon will disable or re-enable AltSnap. When AltSnap is disabled it will no more interfere with the system, this is advised before launching a video game for example.
 
 # Tricks you should know
 Note that those tricks are mostly the same as for the Original AltDrag
@@ -105,7 +109,7 @@ the Shift key.
 * The **Snap to Layout with Shift** option can be used to manage custom windows layout, similar to FancyZones. See [Snap Layout Configuration](https://github.com/RamonUnch/AltSnap/wiki#snap-layout-configuration) for more details.
 * By default AltSnap blocks the Alt+Click, because the window is moved. If you want to be able to Alt+Click in a window you can enable the **Avoid blocking Alt+Click** option. Note that it will disable any double-click actions of AltSnap, also if you perform a *long click* the Alt+Click will always be forwarded, even with this option disabled.
 * The **Snap windows edges** drop-list option serves to select how windows borders will snap to *screen borders* and possibly *outside of windows* or finally even *inside windows*. The option can be disabled and all edge-to-edge snapping can be enabled by holding Shift for the movement. The threshold in pixels for which snapping should occur can be set in the [Advanced](https://github.com/RamonUnch/AltSnap/wiki#advanced) tab.
-* By default when you resize a window from the central region, the windows resizes in **all directions**. This can be changed to the **bottom-right** mode or into a **Move window**.
+* By default when you resize a window from the central region, the windows resizes in **all directions**. This can be changed to the **bottom-right** mode or into a **Move window** and AltSnap will move the windows instead of resizing it, or finally to the **Closest side** mode and AltSnap will cut the central region with two diagonals and use the closest side mode to resize the window.
 
 ![General Tab](https://github.com/RamonUnch/AltSnap/raw/main/HelpImages/GeneralDiag.png)
 
