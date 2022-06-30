@@ -239,21 +239,21 @@ A blacklist can be turned into a whitelist by setting ts first element to `*|*`.
 Finally more blacklists can be found in the `AltSnap.ini` file:
 - **Snaplist:** List of windows with the `name|class` format to which other windows
   should **always** snap. By default windows that have no borders cannot be snapped to use `*|*` if you want to snap to all border-less windows.
-- **MMBLower:** List of windows that should not be lowered with mouse middle
-  click on the title bar. Default: `*|CASCADIA_HOSTING_WINDOW_CLASS` that
-  corresponds to the Windows Terminal window.
+- **MMBLower:** List of windows for which the title bar action should be ignored. Default: `*|CASCADIA_HOSTING_WINDOW_CLASS,*|SDL_app` that
+  corresponds to the Windows Terminal window and all SDL based applications.
 - **SSizeMove:** List of windows to which the WM_ENTERSIZEMOVE / WM_EXITSIZEMOVE messages will not be sent. This is useful for some buggy applications such as iTunes. Keep the default value (`*|iTunes`), unless you know what you are doing.
 - **AResize:** List of windows that AltSnap should always consider as resizable. Only applies when `ResizeAll=0`. Default: `*|SunAwtDialog` for MATLAB's help. To be used if you are not using the **Resize All windows** option and need to resize a specific window
 - **NCHittest:** List of windows for which AltSnap should try directly to question the ancestor window for the Hit-Test, in order to know where the title bar is. Default is `*|ApplicationFrameWindow,*|SDL_app`. You should not modify it unless you know what you are doing.
 
 
 **List of issues in which blacklist was a solution:** 
-* Question about scroll action: https://github.com/RamonUnch/AltSnap/issues/25
-* Full screen application problems: https://github.com/RamonUnch/AltSnap/issues/32
-* Problem with Foxit PDF reader (fake MDI): https://github.com/RamonUnch/AltSnap/issues/47
-* More scroll problems: https://github.com/RamonUnch/AltSnap/issues/48
-* Problems with Microsoft Windows Terminal: https://github.com/RamonUnch/AltSnap/issues/11
-* Blacklist: Partial Name Match: https://github.com/RamonUnch/AltSnap/issues/64
+* Question about scroll action ([Issue #25](https://github.com/RamonUnch/AltSnap/issues/25))
+* Full screen application problems ([Issue #32](https://github.com/RamonUnch/AltSnap/issues/32))
+* Problem with Foxit PDF reader (fake MDI) ([Issue #47](https://github.com/RamonUnch/AltSnap/issues/47))
+* More scroll problems ([Issue #48](https://github.com/RamonUnch/AltSnap/issues/48))
+* Problems with Microsoft Windows Terminal ([Issue #11](https://github.com/RamonUnch/AltSnap/issues/11))
+* Blacklist: Partial Name Match ([Issue #64](https://github.com/RamonUnch/AltSnap/issues/64))
+* Firefox Picture in Picture ([Issue #206](https://github.com/RamonUnch/AltSnap/issues/206))
 
 ## Advanced
 
