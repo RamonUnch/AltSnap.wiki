@@ -544,4 +544,4 @@ Parameters for the task:
 
 4) Add a 10s delay to startup to avoid AltSnap being lunched before the session fully initialized.
 
-![General Tab](https://github.com/RamonUnch/AltSnap/raw/main/HelpImages/taskmgr3.png)
+![General Tab](https://github.com/RamonUnch/AltSnap/raw/main/HelpImages/taskmgr4.png)
