@@ -414,6 +414,38 @@ ResizeRate=4
 ; Recommended is 1 to 5
 ```
 
+## Use more than five mouse buttons
+
+Since AltSnap 1.53 it is possible to use mouse with up to 20 buttons. to do this you must edit the .ini file directly and configure your mouse accordingly. 
+The first step is to assign the extra mouse buttons to keys that you do not want to use. To do this use your specific mouse driver. In my case I could perform this folowing mapping using a Zealot-12 mouse:
+
+![Example of a 12 buttons mouse setup](https://raw.githubusercontent.com/RamonUnch/AltSnap/main/HelpImages/12buttons_example.png)
+
+Then you need to map those keys as mouse buttons in AltSnap.ini file for this you need to write the scan codes of the desired keys that you want altsnap to consider like mouse buttons. Writh the scancodes in the `XXButtons` value in the `[Input]` section:
+```
+in the [Input] section
+XXButtons=B5 B1 B0 B3
+; List of keys that are actually mapped to extra mouse button (6-17)
+; You can specify up to 15 values in the button order you prefer.
+; Any key specified here will behave like a mouse button for AltSnap.
+; Also the key will ALWAYS be unusable outside of AltSnap
+; This is intended for mouse buttons that that are mapped by a
+; driver to keyboard keys, If possible use keys that does not exist
+; on your keyboard ie: F13-F24.
+; The extra buttons defined like this are mapped to MB6/7/8/9(B)(T)
+; If you set for example XXButtons=7C 7D 7E 7F, then:
+; the F13 key will be mapped to MB6, F14 to MB7 etc.
+; MB20 is the maximum button. Those buttons can be added to the Hotclicks
+```
+Now those keys are mapped to buttons 6, 7, 8 and 9. Those keys will be unusable in other programs so chose wisely your mapping.
+Once those keys are mapped you can use moure mouse actions for example you can set `MB8=Minimize`. Keep in mind that for each button you have the titlebar variant and also an alternate action ie:
+```
+MB8=Minimize   ; Normal action
+MB8B=Maximize  ; Alternate action
+MB8T=Roll      ; Titlebar action
+BM8TB=Lower    ; Alternate titlebar action
+```
+
 # Solve Common problems
 There are some known bugs that cannot be fixed by modifying AltSnap, as well as some bugs that I still have no no clues on how to fix. Here is a list of the most common problems encountered by my users and how to fix them.
 
