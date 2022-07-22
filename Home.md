@@ -329,6 +329,17 @@ ScrollLockState=0
 ; If set to 1, enables AltSnap only if Scroll lock is on.
 ; Set to 3 if you want AltSnap to be disabled when scroll lock is ON
 ```
+Inf you want to change the color of the hollow rectangle use the following variable:
+
+```
+In the [Input] section:
+
+FrameColor=80 00 80
+; Space separated hexadecimal Color in RR GG BB of the hollow rectangle that is
+; used when you disabled the FullWin option/Show window content while dragging
+; eg: 00 00 00 for black, FF 00 00 for red, 80 00 80 dark violet...
+```
+
 
 As stated in the Blacklist section you have also the following extra blacklists in the ini file:
 ```
