@@ -254,6 +254,7 @@ Finally more blacklists can be found in the `AltSnap.ini` file:
 * Problems with Microsoft Windows Terminal ([Issue #11](https://github.com/RamonUnch/AltSnap/issues/11))
 * Blacklist: Partial Name Match ([Issue #64](https://github.com/RamonUnch/AltSnap/issues/64))
 * Firefox Picture in Picture ([Issue #206](https://github.com/RamonUnch/AltSnap/issues/206))
+* The titlebar on the window created by scrcpy isn't detected by altdrag [Issue #241](https://github.com/RamonUnch/AltSnap/issues/241)
 
 ## Advanced
 
