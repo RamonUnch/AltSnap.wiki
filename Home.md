@@ -364,6 +364,10 @@ SSizeMove=*|iTunes
 NCHittest=*|ApplicationFrameWindow,*|SDL_app
 ; List of windows for which AltSnap should try directly to question the
 ; ancestor window for the Hittest, in order to know where the title bar is.
+
+Bottommost=*|RainmeterMeterWindow
+; List of windows that should be kept below other Windows that are lowered
+; by AltSnap. Default is *|RainmeterMeterWindow for Rainmaker skin windows.
 ```
 Be careful when editing those blacklists to respect the syntax, and to test that the intended effect is obtained.
 
@@ -402,10 +406,30 @@ You can also modify the duration that is used for the Max snapping speed:
 ```
 In the [Advanced] section
 
-AeroSpeedTau=32
-; AeroSpeedTau to specifies Tau time in milliseconds (default 32).
+AeroSpeedTau=64
+; AeroSpeedTau to specifies Tau time in milliseconds (default 64).
 ; Ahat is used for the max snapping speed calculus.
 ```
+
+```
+In the [Advanced] section
+
+BLCapButtons=3
+; Mouse Buttons for which the caption buttons and the top resizing
+; border will not be considered by AltSnap for the Titlebar action.
+; Use 0 to include all mouse buttons.
+; Use 1 to exclude the left mouse button only.
+; Use 3 (1+2) to exclude the left and right mouse buttons (default).
+; Use -1 to exclude all mouse buttons and wheel.
+; You can specify any value in decimal converted from a bit mask in the order
+; of mouse buttons ie: LMB RMB MMB MB4 MB5...MB20 VWHEEL HWHEEL.
+; use BLCapButtons=0 if you always want titlebar actions to be applied
+; when clicking caption buttons and use -1 if you never want this.
+; For a custom value add the numbers corresponding to each mouse button:
+; LMB: 1, RMB: 2, MMB: 4, MB4: 8 MB5: 16 MBX: 2^(X-2)
+; VWheel: 1048576, HWheel: 2097152 (buttons 21 and 22)
+```
+
 
 Finally you have the Performances section
 ```
