@@ -349,11 +349,12 @@ In the [Blacklist] section
 Snaplist=*|BaseWindow_RootWnd,*|SkinWnd,*|ChatSkinWnd,*|SpotifyMainWindow,*|USurface_33202,Winamp Playlist Editor|Winamp PE,*|M4W_MainWindow
 ; List of Windows on that should be snapped to, even though they have no caption.
 
-MMBLower=*|CASCADIA_HOSTING_WINDOW_CLASS
-; List of windows that should NOT be lowered by middle click on the title bar.
+MMBLower=*|CASCADIA_HOSTING_WINDOW_CLASS,*|SDL_app,*|MozillaDialogClass
+; List of windows for which the Titlebar action should not be performed.
+; default is MS-WindowTerminal and all SDL programs.
 
 AResize=*|SunAwtDialog
-; List of windows that AltSnap should consider as resizeable
+; List of windows that AltSnap should consider as always resizeable
 ; Only applies when ResizeAll=0
 ; eg: *|SunAwtDialog for MATLAB's help.
 
@@ -361,7 +362,7 @@ SSizeMove=*|iTunes
 ; List of windows to which the WM_ENTERSIZEMOVE / WM_EXITSIZEMOVE messages will NOT
 ; be sent. Keep the default value unless you know what you are doing.
 
-NCHittest=*|ApplicationFrameWindow,*|SDL_app
+NCHittest=*|ApplicationFrameWindow
 ; List of windows for which AltSnap should try directly to question the
 ; ancestor window for the Hittest, in order to know where the title bar is.
 
