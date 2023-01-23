@@ -207,7 +207,7 @@ Finally you have a few special options that enable keyboard only shortcuts.
 ![Extra characters menu](https://github.com/RamonUnch/AltSnap/raw/main/HelpImages/unikeymenu.png)
 
 ## Blacklists
-Sometimes AltSnap action interacts with a window in an unintended manner.  For example, if you use Alt+Click on a specific window and you do not want AltSnap to move the window you can add the window name to the windows blacklist.  All the list are comma separated and take no spaces before the comma.  A space can be present in the item itself or before the item.
+Sometimes AltSnap action interacts with a window in an unintended manner. For example, if you use Alt+Click on a specific window and you do not want AltSnap to move the window you can add the window name to the windows blacklist.  All the list are comma separated and take no spaces before the comma.  A space can be present in the item itself or before the item.
 
 ![Blacklist Tab](https://raw.githubusercontent.com/RamonUnch/AltSnap/main/HelpImages/BlacklistDiag.png)
 
@@ -227,8 +227,15 @@ Sometimes AltSnap action interacts with a window in an unintended manner.  For e
 - **Process not to be paused or killed:** Only applies for the Pause and kill
   action when enabled on Alt+Shift+Pause or Ctrl+Alt+F4.  These are the program names.
 
+As of version 1.58, the full format of a blacklist is: `exename1.exe:title1|class1, exename2.exe:title2|class2, exename3.exe:title3|class3, ...` There are also some more formats:
+- You can specify the exe name only: `exename1.exe, exename2.exe, exename3.exe` in this case all the windows from those exe will be blacklisted.
+- You can specify the title|class only: `title1|class1, title2|class2, title3|class3` in this case all the windows with those `class|title` format will be blacklisted whichever the exename.
+- You can put a star `*` character to match everything ie: `exename1.exe:*|*` is equivalent to `exename1.exe` `*:title|class` is equivalent to `title|class`
+
 Program names are pretty straightforward to find. However a finer control can be done using the window's `title|class` information; they can be found for a specific window using the small target in the identify window section of the Blacklist tab. You can include all the possible names by using the `*|class` format. This is useful for most programs that have a non-constant title, for example Notepad.exe's title is actually the name of the file you are currently editing.
 The other way around can be used and you can specify `title|*` which means that all the windows that have this title regardless of their `class` name will be blacklisted. This is a much less common usage.
+
+Another useful usage possible since version 1.58 is `exename.exe:*|class` which will blacklist windows that are of the specific class but only for the specified exename.
 
 On any `title|class` formatted blacklist you can since version 1.44 use a partial name matching. However it is limited: you can use the format: `*end of title|beginning of class*` have a look at [#64](https://github.com/RamonUnch/AltSnap/issues/64) for an example.
 
