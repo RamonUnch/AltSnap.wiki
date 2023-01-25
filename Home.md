@@ -271,7 +271,10 @@ You have a **Metric** section at the top and a **Behavior** section at the botto
 ### Metrics
 To test metrics options, I advise to click on the **Test Window** button. it will display a window with the 9 resizing regions drawn.
 
-* **Center fraction (%):** fraction of the Central region. default is 24%, in very old AltSnap versions it was 33%, You can set any value from 0 to 100. If you set 0, then there will be no central region and just 4 "corner" quadrants. If you set 100 you will have only the a central region. This can be combined with the Bottom-right center resize mode in order to resize in Bottom-right mode on all the window.
+* **Center/Sides fraction (%):** fraction of the Central region / sidesregion. default is 24% for both, in very old AltSnap versions it was 33%, You can set any value from 0 to 100. If you set 0 for both, then there will be no central region and just 4 "corner" quadrants. If you set 100 for the center fraction, you will have only the a central region. This can be combined with the Bottom-right center resize mode in order to resize in Bottom-right mode on all the window. Any combination of value can be used, see below for some examples.
+
+![Center/Sides fraction](https://github.com/RamonUnch/AltSnap/raw/main/HelpImages/Fractions.png)
+
 * **Areo offset (%) Horizontal:** and **Vertical:** Both goes from 0-100% and adjust the position in fraction of the monitor at which the Aero-snapped windows will meet both horizontally and vertically (default is 50:50). For example if you set 66% for the horizontal offset then a window snapped to the left will occupy 66% of the monitor width and the 34% will be use for windows snapped to the right. same for top and bottom fraction using the Vertical option.
 * **Snap Threshold (pixels):** lets you adjust the distance in pixels between the edges of two windows at which the moved windows will be snapped to the borders of the other or of the monitor. default value is 20 pixels.
 * **Aero Threshold (pixels):** lets you adjust the distance in pixels between the cursor and the side of the monitor below which the window will be Aero-snapped to fill a fraction of the monitor. Default is 5 pixels. You may want to increase this value if you use multiple monitors and want to snap windows between the two monitors without pressing Ctrl or Shift.
