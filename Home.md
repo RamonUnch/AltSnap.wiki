@@ -13,7 +13,10 @@ choco uninstall altsnap
 ```
 If you want to install/upgrade or uninstall AltSnap.
 
-Also, you can use [winget](https://docs.microsoft.com/en-us/windows/package-manager/winget/) (package maintained by [**crramirez**](https://github.com/crramirez)):
+The chocolatey package is maintained by myself and will in sync with the GitHub release (may be a couple days delay).
+Other packages are maintained by other people, so I am not responsible for issues relating to those packages. Always double check the source you are using to be sure of what you get. The other packages might not be up to date.
+
+You can use [winget](https://docs.microsoft.com/en-us/windows/package-manager/winget/) (package maintained by [**crramirez**](https://github.com/crramirez)):
 ``` 
 winget install altsnap
 winget upgrade altsnap
