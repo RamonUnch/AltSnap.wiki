@@ -298,24 +298,6 @@ To test metrics options, I advise to click on the **Test Window** button. it wil
 * **Restore FancyZones snapped windows:** Check if you are using Microsoft Powertoy's FancyZones and you want AltSnap to be able to restore the FancyZones-snapped windows to their previous dimensions. Note that the 64 bit build of AltSnap is necessary for this.
 * **Never restore AltSnapped windows:** If you check this option, AltSnap will no longer restore the old size of a window, when moving it. It will still restore windows that have been snapped by Windows via their title-bar.
 
-## Command line options
-
-There are some useful command line parameters for AltSnap, you can see a short list using the `--help`, or `-help` or `-?` or `/?` options.
-
-* `-m` Multi process mode, it means that a new instance of AltSnap will be started even if it is already running.
-* `-q` Quiet mode. It just means that if a previous instance is detected nothing will be done. Usually AltSnap updates the previous instances' config. It does not do anything in multiple instances mode.
-* `-h` Hides the tray icon, also hides the previous instance tray if AltSnap is already running (unless multi process)
-* `-c` Open the config dialog (can be useful inf you hide the tray and need to see the config).
-
-Finally an action can be executed from the command line. For this you need to be sure to run AltSnap in a single instance mode (no multi), then you can use two different command line options:
-
-* `-afACTION` to execute any desired ACTION on the current foreground window.
-* `-apACTION` to execute any desired ACTION on the pointed window.
-
-This command line mode can be useful if you want to invoke AltSnap from AHK or Clavier+ or similar software.
-Example: `AltSnap.exe -apAlwaysOnTop` to toggle the always on top flag for the pointed window.
-Note that the Move and Resize actions cannot be used this way. Other actions might make no sense when invoked like this.
-
 
 ## Directly edit AltSnap.ini
 
@@ -514,6 +496,25 @@ MB8B=Maximize  ; Alternate action
 MB8T=Roll      ; Titlebar action
 BM8TB=Lower    ; Alternate titlebar action
 ```
+
+# Command line options
+
+There are some useful command line parameters for AltSnap, you can see a short list using the `--help`, or `-help` or `-?` or `/?` options.
+
+* `-m` Multi process mode, it means that a new instance of AltSnap will be started even if it is already running.
+* `-q` Quiet mode. It just means that if a previous instance is detected nothing will be done. Usually AltSnap updates the previous instances' config. It does not do anything in multiple instances mode.
+* `-h` Hides the tray icon, also hides the previous instance tray if AltSnap is already running (unless multi process)
+* `-c` Open the config dialog (can be useful inf you hide the tray and need to see the config).
+
+Finally an action can be executed from the command line. For this you need to be sure to run AltSnap in a single instance mode (no multi), then you can use two different command line options:
+
+* `-afACTION` to execute any desired ACTION on the current foreground window.
+* `-apACTION` to execute any desired ACTION on the pointed window.
+
+This command line mode can be useful if you want to invoke AltSnap from AHK or Clavier+ or similar software.
+Example: `AltSnap.exe -apAlwaysOnTop` to toggle the always on top flag for the pointed window.
+Note that the Move and Resize actions cannot be used this way. Other actions might make no sense when invoked like this.
+
 
 # Solve Common problems
 There are some known bugs that cannot be fixed by modifying AltSnap, as well as some bugs that I still have no no clues on how to fix. Here is a list of the most common problems encountered by my users and how to fix them.
