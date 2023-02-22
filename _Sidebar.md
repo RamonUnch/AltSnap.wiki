@@ -7,5 +7,6 @@
 ### [Blacklists](https://github.com/RamonUnch/AltSnap/wiki#blacklists)
 ### [Advanced](https://github.com/RamonUnch/AltSnap/wiki#advanced)
 ### [Directly edit .ini file](https://github.com/RamonUnch/AltSnap/wiki#directly-edit-altsnapini)
+## [Command Line options](https://github.com/RamonUnch/AltSnap/wiki#command-line-options)
 ## [Solve common problems](https://github.com/RamonUnch/AltSnap/wiki#solve-common-problems)
 ## [Setup autostart](https://github.com/RamonUnch/AltSnap/wiki#setup-auto-start)
