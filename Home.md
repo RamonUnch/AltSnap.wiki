@@ -629,7 +629,21 @@ User Account Control (UAC) will prompt you to authorize AltSnap to run elevated.
 3) In the **Task Scheduler**, select **Action->Import Task...** and select the AltSnap.xml file
 4) Go into the **Actions** tab, double click on the path to AltSnap.exe and Update it.
 
-**SOLUTION 2: Manual config**
+**SOLUTION 2: Command Line**
+Create task with:
+```
+schtasks /create /f /tn "RunAltSnap" /tr "C:\Path\To\AltSnap.exe" /sc onlogon /rl highest
+```
+Check if the task exists with:
+```
+schtasks /query /tn "RunAltSnap" /fo LIST
+```
+Delete the task with:
+```
+schtasks /delete /tn "RunAltSnap" /f
+```
+more details in issue #461.
+**SOLUTION 3: Manual config**
 Parameters for the task:
 
 1) Run as Users and highest privilege
