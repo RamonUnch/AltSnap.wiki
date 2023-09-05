@@ -123,13 +123,43 @@ the Shift key.
 Since AltSnap version 1.47 a zone/snap layout can be configured, similarly to the Microsoft Powertoys.FancyZones tool.
 for this you have to enable the **Snap to Layout with Shift (configure with tray menu)** option in the General section of the config dialog.
 
-At this point, you can open several **Test Windows** from the tray menu, arrange those windows as you please. an example is presented below:
+At this point, you can open several **Test Windows** from the tray menu, arrange those windows as you please. Note that once you have opened one test window, you can open others with the Ctrl+N shortcut. An example is presented below:
 
 ![Test windows to be saved as snap layout](https://github.com/RamonUnch/AltSnap/raw/main/HelpImages/SnpaLayoutEg.png)
 
 Once the windows are in the place you want, hit the **Save test windows as snap layout** menu entry from the tray. It will ask you for confirmation, hit OK, then all the test windows should close and you can start snapping to the new **Snap Layout** using the Shift key. In order to extend a window on several zones, add the Ctrl key and drag on the zones you want the window to be extended to (like with FancyZones). You can also point the cursor at a junction between two or more zones and the window will be extended to all the zones that are within the `InterZone` value that con be configured in the `[Zones]` section of the `.ini` file.
 
-**Advice:** for the best FancyZones integration, once you setup your zones under FancyZones, recreate it with the test windows (using FancyZones), then save them to AltSnap, Once you have done that be sure to check the **Restore Snapped windows with normal move** and the **Restor FancyZones snapped windows** options in the Advanced tab of the config.
+**Advice:** for the best FancyZones integration, once you setup your zones under FancyZones, recreate it with the test windows (using FancyZones), then save them to AltSnap, Once you have done that be sure to check the **Restor FancyZones snapped windows** option in the Advanced tab of the config.
+
+More advanced configuration can be done via the ini file directly in the [Zones] section:
+```
+[Zones]
+UseZones=1
+; If set to 1, enables Snap Layouts (Zones)
+; If set to 3, enables Grid mode (configure below)
+; If 4 is added window is extended without Ctrl.
+; If 8 is added snapping will occur without Shift ie: 1+8 => UseZones=9.
+; Shift will disable Zones instead.
+; recomended is UseZones=1 or 9 for normal snap Layout with or w/o shift
+; and 3+4 => UseZones=7 for grid mode.
+
+ZSnapMode=0
+; Zone snapping strategy
+; Set to 0 to snap to the zones pointed by the cursor (default).
+; Set to 1 to snap to the zone which center is the nearest from the cursor
+; There is always a the InterZone tolerance to snap to several zones.
+
+InterZone=32
+; Size in pixels between zones from -128 to +127 (default 32)
+; where the window will be snapped to the union of zones.
+; If set to 0, you cannot cover more than one zone.
+
+MaxLayouts=4
+; Maximum number of layouts that you can switch btween
+; Set to 0 or 1 if you want a single layout, 10 max.
+LayoutNumber=0
+; Currently selected layout (from 0 to MaxLayouts-1)
+```
 
 ### Grid Mode
 
