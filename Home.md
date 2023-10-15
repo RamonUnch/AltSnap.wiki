@@ -662,7 +662,7 @@ User Account Control (UAC) will prompt you to authorize AltSnap to run elevated.
 **SOLUTION 2: Command Line**
 Create task with:
 ```
-schtasks /create /f /tn "RunAltSnap" /tr "C:\Path\To\AltSnap.exe" /sc onlogon /rl highest
+schtasks /create /f /tn "RunAltSnap" /tr "C:\Path\To\AltSnap.exe" /sc onlogon /rl highest /delay 00:10
 ```
 Check if the task exists with:
 ```
